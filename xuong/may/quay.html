@@ -1,9 +1,13 @@
 <!DOCTYPE html><meta charset="utf-8"><style>body{margin:0;background:#000}</style><script type="importmap">{"imports":{"three":"/xuong/may/node_modules/three/build/three.module.js","three/addons/":"/xuong/may/node_modules/three/examples/jsm/"}}</script><script type="module">
-import {taoMay} from '/xuong/may/the-gioi.js';import {napChu,phuDe,the} from '/xuong/may/chu.js';
+import {taoMay,taoMin,nheHoa} from '/xuong/may/the-gioi.js';import {napChu,phuDe,the,mauThe} from '/xuong/may/chu.js';
 const Q=new URLSearchParams(location.search),{CANH,THE}=await import(`/phim/${Q.get('tap')}/canh.js`),P=await(await fetch('/phim.json')).json();await napChu();
-const w=+Q.get('w')||720,h=Math.round(w*16/9),W=1080,H=1920,{r,env}=taoMay(w,h),c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),b=document.createElement('canvas');b.width=270;b.height=480;const y=b.getContext('2d');let so=0,K;
-window.khung=(i,t)=>{const q=P.canh[i-1],d=q.d;if(so!==i){K=CANH[i](env);so=i;}K.ve(t,d);r.toneMappingExposure=K.phoi||1.05;r.render(K.scene,K.cam);
- x.imageSmoothingQuality='high';x.drawImage(r.domElement,0,0,W,H);y.filter='brightness(.72) contrast(1.9) blur(7px)';y.drawImage(r.domElement,0,0,270,480);x.globalCompositeOperation='screen';x.globalAlpha=.34;x.drawImage(b,0,0,W,H);x.globalAlpha=1;x.globalCompositeOperation='source-over';
- let g=x.createRadialGradient(W/2,H*.47,H*.26,W/2,H*.5,H*.66);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(4,3,10,.62)');x.fillStyle=g;x.fillRect(0,0,W,H);
- for(const[a,k,n,o]of THE[i]||[])the(x,W,H,n,t-a*d,k*d+.2,o||{});const T=q.a+t;phuDe(x,W,H,P.chu.find(z=>T>=z.a&&T<z.b),T);return c.toDataURL('image/jpeg',.93);};window.xong=1;
+const w=+Q.get('w')||720,h=Math.round(w*16/9),W=1080,H=1920,{r,env}=taoMay(w,h),c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),b=document.createElement('canvas');b.width=270;b.height=480;const y=b.getContext('2d'),min=taoMin(r,w,h);let so=0,K,kb=0;const TOI=(()=>{const q=document.createElement('canvas');q.width=270;q.height=480;const z=q.getContext('2d'),g=z.createRadialGradient(135,480*.47,480*.26,135,240,480*.66);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(4,3,10,.62)');z.fillStyle=g;z.fillRect(0,0,270,480);return q;})();
+const TU=(q)=>q.nhan&&q.nhan[0]!=='...'?[[.06,.94,{chu:q.nhan[0],nho:q.nhan[1],mau:mauThe(q.nhan[0])}]]:[];   // thẻ mặc định lấy thẳng từ cột nhãn của kịch bản
+window.khung=(i,t)=>{const q=P.canh[i-1],d=q.d;if(so!==i){if(K)K.scene.traverse(o=>{o.geometry?.dispose();[o.material].flat().forEach(m=>m?.dispose?.());o.isInstancedMesh&&o.dispose();});K=CANH[i](env);nheHoa(K.scene);so=i;kb=0;}K.ve(t,d);if(kb++%2===0||Q.get('mau'))r.shadowMap.needsUpdate=true;r.toneMappingExposure=K.phoi||1.05;r.render(K.scene,K.cam);min();
+ x.imageSmoothingQuality='medium';x.drawImage(r.domElement,0,0,W,H);y.filter='brightness(.72) contrast(1.9) blur(7px)';y.drawImage(r.domElement,0,0,270,480);x.globalCompositeOperation='screen';x.globalAlpha=.34;x.drawImage(b,0,0,W,H);x.globalAlpha=1;x.globalCompositeOperation='source-over';
+ x.drawImage(TOI,0,0,W,H);
+ K.ve2d?.(x,W,H,t,d);
+ for(const[a,k,n,o]of(THE||{})[i]||(K.koThe?[]:TU(q)))the(x,W,H,n,t-a*d,k*d+.2,o||{});const T=q.a+t;phuDe(x,W,H,P.chu.find(z=>T>=z.a&&T<z.b),T);return c.toDataURL('image/jpeg',.93);};// bảng cảnh rút gọn để xuong/goi-am.py đặt tiếng động
+const LOAI=[['ga',/gaRung\(/],['khi',/\bkhi\(/],['de',/deNui\(/],['cho',/dauCho\(/],['cao',/\bcao\(/],['ret',/retThac\(/],['ran',/thanDai\(/],['ma',/f4f6ff/],['chuot',/9a8f86/]];
+window.bang=()=>(CANH.BANG||[]).map(c=>typeof c==='function'?null:{b:typeof c.b==='string'?c.b:'',h:c.h||'',ten:!!c.ten,v:(c.v||[]).map(([m,,,,,,dt,o={}])=>({m:typeof m==='string'?m:m.ma||(LOAI.find(([,r])=>r.test(m.toString()))||['fn'])[0],dt:dt||'',ic:o.ic||[],tu:o.tu,den:o.den,toi:!!o.toi,p:o.p||{}}))});window.xong=1;
 </script>

@@ -1,0 +1,58 @@
+tap: 10
+ten: Con nghê
+con_goc: Chó nhà
+moi_truong: Cổng đình làng
+tieude: Chó nhà ngồi canh cổng đình cả nghìn năm thì thành con gì? 🐶
+mota: Bà bảo ngồi đây, bà vào tí bà ra. Thế là nó ngồi. Nó mượn đồ của bốn loài có thật để ngồi cho yên, và nghìn năm sau vẫn còn ngồi đó.\n\nĐây là TIẾN HÓA GIẢ TƯỞNG. Ngoài đời, một con vật không tự tiến hóa trong đời mình. Các khả năng được mượn thì có thật, nguồn ghi bên dưới.
+ghim: Làng bạn có con nghê nào không? Kể mình nghe với 👇
+hashtag: #tienhoagiatuong #connghe #linhvatviet #dinhlang #Shorts
+
+# mo
+Chó theo bà ra đình | CHÓ NHÀ ~ rất nghe lời | Một con chó vàng theo bà ra đình. Bà bảo: ngồi đây canh cổng, bà vào tí bà ra.
+Chó ngồi chờ, mặt trời lặn | BÀ VÀO TÍ ~ tí là bao lâu? | Nó ngồi. Còn bà thì gặp hội bạn. Mà bạn biết rồi đấy, tí của bà là bao lâu.
+Cận mặt chó nhìn đĩa xôi | MƯA? NẮNG? MÙI XÔI GÀ? | Mưa, nắng, kẻ trộm, và mùi xôi gà bay từ trong đình ra. Theo bạn, nó chịu được cái nào?
+Bóng con thú ngồi trước cổng | NGHÌN NĂM SAU | Nó chịu được hết. Nghìn năm nữa nó vẫn ngồi đó, và ai đi qua cũng mỉm cười.
+
+# luat
+Chó ngồi run run | NHIỆM VỤ: NGỒI YÊN | Nhiệm vụ nghe thì dễ: ngồi yên một chỗ. Với chó, đấy là việc khó nhất trên đời.
+Con gà đi ngang | PHÚT THỨ TƯ | Tới phút thứ tư, có con gà đi ngang. Nó rung cả người, mà không dám nhúc nhích.
+Quầy mượn đồ | QUẦY MƯỢN ĐỒ ~ của tự nhiên | May là quầy mượn đồ của tự nhiên mở ngay cổng đình. Đồ của loài có thật, và món nào cũng có tác dụng phụ.
+
+# mon1
+Cò mỏ giày | MÓN 1: CÒ MỎ GIÀY | Món thứ nhất, mượn của cò mỏ giày châu Phi: tài đứng im.
+Cò đứng im như tượng | ĐỨNG IM HÀNG GIỜ | Con này đứng im như tượng hàng giờ liền để rình cá. Nhìn cứ tưởng ai để quên con cò nhựa.
+Chó im phăng phắc | IM PHĂNG PHẮC | Chó học theo. Không vẫy đuôi, không chớp mắt. Im phăng phắc.
+Chó bị treo nón lên đầu | TÁC DỤNG PHỤ | Tác dụng phụ: im quá, khách tới đình treo luôn cái nón lên đầu nó.
+
+# mon2
+Mưa dầm trên chó | MƯA BA THÁNG | Rồi mưa. Mưa suốt ba tháng, lông lá ướt sũng.
+Tê tê | MÓN 2: TÊ TÊ | Món thứ hai, mượn của tê tê: bộ áo vảy.
+Vảy tê tê và móng tay | LOÀI THÚ DUY NHẤT CÓ VẢY | Tê tê là loài thú duy nhất trên đời có vảy. Vảy làm bằng chất sừng, y như móng tay bạn.
+Vảy tê tê bị gạch chéo | ĐỪNG MUA VẢY TÊ TÊ | Mà đã là móng tay thì chẳng chữa được bệnh gì đâu nhé. Đừng ai mua vảy tê tê.
+Chó mặc áo vảy | ÁO VẢY | Chó mặc áo vảy vào, mưa trôi tuồn tuột. Lưng lấp lánh từng hàng.
+Chó ngứa không gãi được | TÁC DỤNG PHỤ | Tác dụng phụ: ngứa ở dưới vảy, mà nhiệm vụ là ngồi yên. Khổ tâm vô cùng.
+
+# mon3
+Trẻ con trèo lên lưng, bóng bay tới | BỊ VA ĐẬP | Rồi trẻ con trèo lên cưỡi, xe bò quệt vào, bóng đá trúng đầu. Phải cứng hơn nữa.
+Bào ngư | MÓN 3: BÀO NGƯ | Món thứ ba, mượn của bào ngư: lớp xà cừ.
+Lớp gạch xà cừ | DAI GẤP KHOẢNG 3.000 LẦN ~ so với khoáng làm ra nó | Thứ khoáng làm ra nó họ hàng với viên phấn. Nhưng xếp thành từng lớp mỏng như xây gạch, thì dai hơn khoảng ba nghìn lần.
+Chó cứng và bóng như đá | CỨNG NHƯ ĐÁ | Người nó cứng dần, bóng dần. Sờ vào thấy mát lạnh.
+Chó vẫy đuôi không nổi | TÁC DỤNG PHỤ | Tác dụng phụ: có người khen ngoan, nó muốn vẫy đuôi. Mà cứng quá, vẫy không nổi.
+
+# mon4
+Công xòe đuôi | MÓN 4: CÔNG | Thế thì mượn cái đuôi khác. Món thứ tư, mượn của công: nghề khoe đuôi.
+Công rung đuôi | RUNG 25 LẦN MỖI GIÂY | Công xòe đuôi rồi rung hai mươi lăm lần mỗi giây. Lông thì rung, mà mấy con mắt trên lông trông như đứng yên.
+Chó bờm xoắn, đuôi xòe | BỜM XOẮN, ĐUÔI XÒE | Nó mượn về. Đuôi xòe như ngọn lửa, bờm xoắn từng lọn. Ngồi yên mà vẫn thấy vui.
+Chó đẹp rực rỡ | TÁC DỤNG PHỤ: KHÔNG CÓ | Tác dụng phụ: không có. Lần này thì không. Nó đẹp thật.
+
+# lat
+Bốn mùa trôi qua cổng đình | NGHÌN NĂM ~ giả tưởng | Mưa qua, nắng qua, giặc giã qua. Làng mấy lần dựng lại đình. Nó vẫn ngồi đó.
+Kẻ trộm rình trước cổng rồi quay đi | KẺ TRỘM ~ ghé qua, rồi về | Có lần kẻ trộm mò tới, ngước lên, thấy cái mặt nó đang cười. Tự nhiên thấy ngại, lại thôi, đi về.
+
+# ket
+Tờ hóa đơn | HÓA ĐƠN | Tính tiền nào. Dáng con chó nhà. Vảy trên lưng. Bờm xoắn, đuôi xòe. Ngồi canh cổng đình. Và lúc nào cũng cười.
+Con nghê hiện ra | CON NGHÊ | Ông bà mình gọi nó là... con nghê!
+Nghê ở cổng đình | LINH VẬT CỦA NGƯỜI VIỆT | Nghê là linh vật rất Việt. Nhiều con nghê cổ mang dáng chó, bụng thon, nét mặt gần gũi, không để dọa ai.
+Dân làng cười | NÓI CƯỜI NHƯ NGHÊ | Thế nên mới có câu: nói cười như nghê.
+Chó nhà chạy lăng xăng | TIẾN HÓA GIẢ TƯỞNG ~ khả năng mượn là có thật | Đây là tiến hóa giả tưởng. Chó nhà bạn mà ngồi yên được bốn phút đã là kỳ tích rồi.
+Bà bước ra, đuôi đá khẽ vẫy | ... | Ơ, bà ra rồi kìa. Ngoan, về thôi con! Và cái đuôi đá, khẽ vẫy một cái.

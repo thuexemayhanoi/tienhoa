@@ -1,0 +1,40 @@
+// Tập 10 · Chó nhà thành con nghê
+import {tap} from '/xuong/may/dao-dien.js';import {choNgoi,mon,ba,treCon,trom,nguoiLang,bong,dia,xaCu} from '/tai-san/kho/lai.js';
+const D='BC34',N0=choNgoi(),NI=choNgoi({im:1}),NN=choNgoi({im:1,non:1}),NV=choNgoi({im:1,vay:1}),NX=choNgoi({vay:1,da:1,im:1}),NB=choNgoi({vay:1,da:1,bom:1,xoe:1}),NC=choNgoi({vay:1,da:1,bom:1,xoe:1,im:1}),Z=1.6;
+const HD=mon('DC07',{dong:[['Dáng chó nhà',6],['Vảy trên lưng',7],['Bờm xoắn, đuôi xòe',8],['Canh cổng đình',9],['Lúc nào cũng cười',9]],tong:'nghìn năm'});
+export const THE=null;
+export const CANH=tap([
+{b:D,v:[[ba,-.38,0,Z,1.05,.35,'gat:.10:3'],['SV55',.5,0,Z+.3,.78,-.35,'nhun',{ic:[['tim',.35]]}]],c:'gan:0+1'},
+{b:D,v:[[N0,0,0,Z,1.1,.15,'nhun:.02',{ic:[['...',.35],['?',.6]]}]],c:'gan',h:'phu:#ff9a5a:.55@.25'},
+{b:D,v:[[N0,-.12,0,Z,1.1,.3,'nhun:.03',{ic:[['giot',.3]]}],[()=>dia({mau:'#f4c93a',mau2:'#d98a2a'}),.55,.02,Z+.9,1.15,0,'moc@.4',{ic:[['tim',.6]]}]],c:'gan:0+1:1.05',h:'bui:#ffe6a0'},
+{b:D,v:[['SV56',0,0,Z,1.05,0,'moc',{toi:'#1a0f08'}]],c:'gan',h:'chop:#ffe6b0'},
+{b:D,v:[[N0,0,0,Z,1.15,0,'run:1.3',{ic:[['giot',.15],['giot',.4]]}]],c:'gan'},
+{b:D,v:[['SV17',0,0,Z+1.2,.72,1.3,'quaP:1.0 nhay:.05:.3'],[NI,0,0,Z-.2,1.05,0,'run:1.6@.25',{ic:[['!',.3]]}]],c:'gan:1:1.0'},
+{b:D,v:[['DC05',0,0,.6,1,0,''],[N0,0,.92,1.05,.85,0,'vaoT nhun@.2',{ic:[['?',.35]]}]],c:'gan:0:.95 / gan:1:.9@.45'},
+{b:'BC25',v:[['SV58',0,.1,1.3,1.05,.3,'']],c:'gan',h:'bui'},
+{b:'BC25',v:[['SV58',-.1,.1,1.1,1.05,.3,'',{v:.12,ic:[['...',.5]]}],['SV03',.85,.05,2.0,.8,-.4,'nhay:.3:.5',{ic:[['?',.55]]}]],c:'gan:0+1'},
+{b:D,v:[[NI,0,0,Z,1.15,0,'',{p:{nham:.02}}]],c:'gan / can:0:.66@.5'},
+{b:D,v:[[NN,0,0,Z,1.05,0,'',{p:{nham:.02},ic:[['...',.35]]}],[()=>nguoiLang({ao:'#3f7fb0'}),.95,0,Z-.3,.92,-.5,'vaoP:2']],c:'gan:0+1'},
+{b:D,v:[[N0,0,0,Z,1.1,0,'run:.8',{p:{nham:.4},ic:[['giot',.1],['giot',.35]]}]],c:'gan',h:'mua toi:.20'},
+{b:'BC18',v:[['SV57',0,0,.9,1.15,.6,'di']],c:'gan',h:'la:#9fc85a'},
+{b:'BC18',v:[['SV57',0,0,.9,1.2,.35,'nhun:.02']],c:'gan:0:1.1',h:'la:#9fc85a'},
+{b:'BC18',v:[['SV57',0,0,.9,1.1,.5,'nhun:.02',{ic:[['x',.12,-.6],['tim',.55,.5]]}]],c:'gan',h:'la:#9fc85a'},
+{b:D,v:[[NV,0,0,Z,1.1,.85,'moc nhun:.02',{ic:[['sao',.35],['sao',.5]]}]],c:'gan',h:'mua chop sao'},
+{b:D,v:[[NV,0,0,Z,1.15,.4,'run:1.4',{ic:[['gian',.2],['giot',.45]]}]],c:'gan'},
+{b:D,v:[[NV,0,0,Z,1.1,.1,'giat:.4@.45',{ic:[['sao',.5],['sao',.55]]}],[()=>treCon(),-.95,0,Z+.2,.95,.5,'nhay:.16:.4'],[bong,.95,1.35,Z+.6,1.2,0,'quaT:.55 xuong:.4 nhay:.25:.45'],[()=>treCon({ao:'#e8a02a'}),.98,0,Z-.1,.95,-.5,'nhay:.14:.45']],c:'gan:0+1+3',h:'chop@.45 rung@.45'},
+{b:'BC26',v:[['SV59',0,.05,.9,1.2,.2,'']],c:'gan',h:'bot'},
+{b:['#2a5a8a','#bfe6ee','#4f8fa8'],v:[[xaCu,0,.15,.3,.95,.12,'moc dua:.02']],c:'gan',h:'sao@.2 bui'},
+{b:D,v:[[NX,0,0,Z,1.15,.35,'',{ic:[['sao',.2],['sao',.4]]}]],c:'gan',h:'chop sao'},
+{b:D,v:[[NX,-.1,0,Z,1.05,.2,'run:.5@.5',{p:{vay:2,nham:.05},ic:[['giot',.6]]}],[()=>nguoiLang({ao:'#c8553d'}),.95,0,Z-.1,.95,-.5,'nhun',{ic:[['tim',.25]]}]],c:'gan:0+1'},
+{b:'BC09',v:[['SV60',0,0,.6,1.05,0,'']],c:'gan',h:'bui'},
+{b:'BC09',v:[['SV60',0,0,.6,1.1,0,'run:.5']],c:'gan:0:1.15',h:'bui'},
+{b:D,v:[[NB,0,0,Z,1.15,.3,'moc nhun:.03',{ic:[['sao',.35]]}]],c:'gan',h:'chop sao'},
+{b:D,v:[[NB,0,0,Z,1.15,0,'dua:.04:2',{ic:[['sao',.1],['sao',.25],['tim',.45]]}]],c:'vong',h:'nhat:.35 bui:#ffe6a0'},
+{b:D,v:[[NC,0,0,Z,1.1,0,'',{p:{nham:.05}}]],c:'gan',h:'mua phu:#7f98c8:.5 la:#d98a3a@.34 phu:#ffd08a:.6@.34 tuyet@.62 chop:#ffffff:.5@.34 chop:#ffffff:.5@.62'},
+{b:D,v:[[NC,.1,0,Z,1.05,-.1,'',{p:{nham:.05}}],[trom,-.95,0,Z+.3,.95,.7,'vaoT:2 giat:.3@.4 raT:4@.66',{ic:[['!',.38],['...',.5]]}]],c:'gan:0+1',h:'phu:#3a4a8a:.75 toi:.10'},
+{b:'BC05',v:[[HD,0,.1,1.6,1.15,0,'moc']],c:'gan:0:1.62'},
+{b:D,v:[['SV56',0,0,Z,1.1,0,'moc nhun:.02']],c:'gan',h:'chop:#ffe6a0@.4 sao@.4 rung@.4',ten:['CON NGHÊ']},
+{b:D,v:[['SV56',-.78,0,Z-.1,.9,.25,'nhun:.015'],['SV56',.78,0,Z-.1,.9,-.25,'nhun:.015',{le:1.2}]],c:'gan:0+1',h:'bui'},
+{b:D,v:[['SV56',0,0,Z,.9,0,'nhun:.03'],['NG01',-1.0,0,Z-.2,.95,.4,'nhay:.08:.4'],[()=>nguoiLang({ao:'#8a4fa3'}),1.0,0,Z-.2,.95,-.4,'nhay:.08:.45',{ic:[['tim',.4]]}]],c:'gan:0+1+2',h:'bui'},
+{b:'BC33',v:[['SV55',0,0,.9,.95,0,'vong:.75:3.4 di',{ic:[['!',.2]]}],['SV17',.2,0,-.5,.7,1.2,'nhay:.2:.3']],c:'gan:0:.62',theo:.1,h:'bui rung:.02'},
+{b:D,v:[[NC,.35,0,Z,1.05,-.15,'',{p:{vay:2,nham:.08},ic:[['tim',.62]]}],[ba,-.62,0,Z-.1,1.05,.55,'vaoT:1.6 gat:.08:3']],c:'lao:0+1',h:'nhat:.28 bui:#ffe6a0'}]);

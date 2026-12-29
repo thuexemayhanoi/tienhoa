@@ -1,0 +1,6 @@
+// Xuất bảng cảnh của một tập (diễn viên, động tác, hiệu ứng) để đặt tiếng: node xuong/may/bang.mjs <thư mục tập> <phim.json> <ra.json>
+import http from 'node:http';import fs from 'node:fs';import path from 'node:path';
+const {chromium}=await import(process.env.PLAYWRIGHT||'/opt/npm-tools/node_modules/playwright/index.mjs');
+const goc=path.resolve(import.meta.dirname,'../..'),[tap,pj,ra]=process.argv.slice(2),ty={'.html':'text/html','.js':'text/javascript','.json':'application/json','.woff2':'font/woff2'};
+const s=http.createServer((r,e)=>{const u=decodeURIComponent(r.url.split('?')[0]);fs.readFile(u==='/phim.json'?pj:path.join(goc,u),(x,d)=>{e.writeHead(x?404:200,{'content-type':ty[path.extname(u)]||'x/y'});e.end(d);});}).listen(0);await new Promise(r=>s.once('listening',r));
+const b=await chromium.launch({executablePath:process.env.CHROME||'/usr/bin/google-chrome',args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('pageerror',e=>console.log('LỖI',e.message));await p.goto(`http://localhost:${s.address().port}/xuong/may/quay.html?tap=${path.basename(path.resolve(tap))}&w=90`);await p.waitForFunction('window.xong',null,{timeout:120000});fs.writeFileSync(ra,JSON.stringify(await p.evaluate(()=>window.bang())));await b.close();s.close();process.exit(0);

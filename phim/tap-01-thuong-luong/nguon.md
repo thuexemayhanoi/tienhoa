@@ -16,7 +16,7 @@ Các khả năng được mượn là có thật. Chuỗi biến đổi ghép ch
 
 Hình dáng thuồng luồng mỗi nơi kể một khác: như rắn, có mào, có hoặc không có chân. Kịch bản nói "ông bà mình gọi", không nói là sử ghi.
 
-Chuyện vua Hùng dạy dân vẽ mình để tránh giao long nằm ở Đại Việt sử ký toàn thư, Ngoại kỷ, phần Hùng Vương. **Chưa đối chiếu nguyên văn bản in**, cần làm trước khi đăng.
+Chuyện vua Hùng dạy dân vẽ mình để tránh giao long nằm ở Đại Việt sử ký toàn thư, Ngoại kỷ, phần Hùng Vương. Đã đối chiếu với bản nguyên văn số hóa của dự án Viet Texts, Đại học Hawaii: <https://sites.google.com/hawaii.edu/viettexts/đvsktt-nk/đvsktt-nk-1>. Sách nói dân đi đánh cá hay bị loài rắn, thuồng luồng cắn hại, vua bảo lấy mực vẽ hình thủy quái lên người.
 
 ## Chỗ dễ nói sai
 

@@ -1,0 +1,58 @@
+tap: 4
+ten: Rồng thời Lý
+con_goc: Rắn
+moi_truong: Trên mây bão
+tieude: Rắn sợ độ cao bị bão cuốn lên mây thì thành con gì? ⛈️
+mota: Một con rắn sợ độ cao bị bão cuốn thẳng lên mây. Nó mượn đồ của ba loài có thật, món nào cũng có tác dụng phụ. Vài triệu năm sau, người ta khắc nó lên đá.\n\nĐây là TIẾN HÓA GIẢ TƯỞNG. Ngoài đời, một con vật không tự tiến hóa trong đời mình. Các khả năng được mượn thì có thật, nguồn ghi bên dưới.
+ghim: Bạn có sợ độ cao không? 👇
+hashtag: #tienhoagiatuong #rongthoily #rongviet #dongvat #Shorts
+
+# mo
+Rắn bị gió cuốn lên | RẮN ~ sợ độ cao | Một con rắn sợ độ cao vừa bị bão cuốn thẳng lên mây.
+Rắn lơ lửng giữa mây bão | TRÊN MÂY ~ không có dây an toàn | Trên này lạnh, gió giật, không khí thì loãng. Mà nó thì làm gì có tay để bám.
+Cận mặt rắn hoảng | RƠI? ĐÔNG ĐÁ? SÉT ĐÁNH? | Theo bạn, nó sẽ rơi, sẽ đông đá, hay bị sét đánh trước?
+Bóng rồng lướt trong mây | VÀI TRIỆU NĂM SAU | Cả ba đều suýt đúng. Nhưng vài triệu năm nữa, người ta sẽ khắc hình nó lên đá.
+
+# luat
+Rắn đang rơi | ĐANG RƠI | Trước mắt thì nó đang rơi. Rơi hơi lâu, nên có đủ thời gian để hối hận.
+Quầy trên mây | QUẦY MƯỢN ĐỒ ~ chi nhánh trên mây | May quá, quầy mượn đồ của tự nhiên có chi nhánh trên mây. Luật vẫn vậy: đồ có thật, kèm tác dụng phụ.
+
+# mon1
+Rắn bay | MÓN 1: RẮN BAY | Món thứ nhất, mượn của một ông anh họ: rắn bay.
+Rắn bay dẹt người lượn | DẸT NGƯỜI RA ~ lượn trung bình 10 mét | Có thật nhé. Nó phóng khỏi ngọn cây, dẹt người ra, uốn lượn giữa không trung, trung bình được chừng mười mét.
+Rắn bay lượn xa | GIỎI NHẤT: 21 MÉT | Con giỏi nhất được hai mươi mốt mét. Nói cho đúng thì nó đâu có bay. Nó chỉ rơi một cách có phong cách.
+Rắn học uốn chữ S | HẾT RƠI | Rắn nhà mình học theo, uốn qua uốn lại như chữ S. Ơ, hết rơi thật.
+Rắn vừa ngủ vừa uốn | TÁC DỤNG PHỤ | Tác dụng phụ: phải uốn liên tục, ngừng uốn là rơi. Từ nay nó ăn cũng uốn, ngủ cũng uốn.
+
+# mon2
+Sét đánh | SÉT ~ nóng gấp 5 lần mặt trời | Đang uốn thì, đoàng! Một tia sét nung không khí nóng gấp năm lần bề mặt mặt trời.
+Rắn cháy xém bốc khói | CHÁY XÉM | Nó cháy xém mất một bên lông mày. Mà rắn thì trước giờ có lông mày đâu.
+Cá chình điện | MÓN 2: CÁ CHÌNH ĐIỆN | Sống cạnh sét thì phải nói được tiếng của sét. Món thứ hai, mượn của cá chình điện.
+Cá chình phóng điện | 860 VÔN ~ cao nhất trong các loài | Loài này phóng được tám trăm sáu mươi vôn, cao nhất từng đo được ở một con vật. Ổ cắm nhà bạn có hai trăm hai mươi thôi.
+Rắn phóng điện lại đám mây | XẸT! | Rắn mượn về. Sét đánh nó, nó đánh lại sét. Xẹt! Đám mây giật mình, lùi ra xa.
+Rắn dựng mào, tim vỡ | TÁC DỤNG PHỤ | Tác dụng phụ: tóc gáy dựng đứng cả ngày. Và không ai dám ôm nó nữa.
+
+# mon3
+Cá mang rổ | MÓN 3: CÁ MANG RỔ | Buồn thì tìm việc mà làm. Món thứ ba, mượn của cá mang rổ: cái miệng bắn nước.
+Cá mang rổ bắn nước | BẮN XA 1,5 MÉT ~ giỏi lắm thì 2–3 mét | Con cá này phun một phát, con bọ trên cành rơi xuống nước. Thường thì xa mét rưỡi, giỏi lắm thì hai, ba mét.
+Rắn hút mây rồi phun | LÀM MƯA | Rắn hút đầy một bụng mây, rồi phun. Dưới đất, bà con ngửa mặt lên: mưa rồi!
+Gió thổi ngược, nước tạt vào mặt rắn | TÁC DỤNG PHỤ | Tác dụng phụ: trên này gió thổi ngược. Mười phát thì chín phát tưới đúng mặt nó.
+Ruộng lúa xanh, nông dân cười | PHÁT THỨ MƯỜI | Nhưng phát thứ mười thì trúng ruộng. Ruộng nào được tưới, lúa ruộng ấy tốt. Bà con để ý hết đấy.
+
+# chan
+Rắn mỏi, lưng đau | MỎI LƯNG | Uốn mãi thì cũng mỏi. Mà mỏi thì phải có chỗ bám để nghỉ.
+Mọc bốn chân nhỏ | 4 CÁI CHÂN ~ giả tưởng | Từ đây là giả tưởng. Đời sau, rồi đời sau nữa, nó mọc ra bốn cái chân nhỏ để bám vào mây.
+Rắn bốn chân ôm đám mây | BÁM VÀO MÂY | Bám vào mây. Mà mây thì có gì để bám. Thôi kệ, nhìn nó đang vui.
+
+# lat
+Đất nứt hạn hán | HẠN HÁN | Rồi một năm, ruộng nứt toác, trời không cho một giọt mưa.
+Rồng lao xuống xuyên mây | NÓ BAY XUỐNG | Con rắn sợ độ cao ngày nào, giờ lao xuyên qua mây. Sấm đi trước, mưa theo sau.
+Dân làng ngước nhìn mưa | MƯA RỒI! | Người ta kể lại chuyện đó cho con. Con kể cho cháu. Kể mãi, kể mãi.
+
+# ket
+Tờ hóa đơn | HÓA ĐƠN | Tính tiền nào. Thân dài uốn như sóng. Mào như ngọn lửa. Đi cùng sấm sét. Và gọi được mưa.
+Rồng thời Lý hiện ra | RỒNG THỜI LÝ | Một nghìn năm trước, người Việt khắc nó lên đá, và gọi nó là... rồng!
+Rồng Lý trên cung điện | RỒNG THỜI LÝ ~ thân uốn đều như sóng | Rồng thời Lý đúng là như thế: thân trơn dài như rắn, uốn đều như sóng, từ đầu tới tận đuôi.
+Kinh thành Thăng Long | THĂNG LONG ~ năm 1010 | Cũng thời ấy, kinh đô nước mình có một cái tên rất đẹp. Thăng Long, nghĩa là rồng bay lên.
+Rắn nằm trong hang | TIẾN HÓA GIẢ TƯỞNG ~ khả năng mượn là có thật | Đây là tiến hóa giả tưởng thôi nhé. Rắn ngoài đời gặp bão thì nằm im trong hang.
+Rắn nhắm mắt trên mây | ... | Còn con rắn ngày xưa vẫn giấu một chuyện. Mỗi lần cất cánh, nó đều nhắm mắt.

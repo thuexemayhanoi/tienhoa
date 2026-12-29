@@ -1,7 +1,7 @@
 """Tiếng động và nhạc tự làm bằng mã, trộn dưới giọng đọc.
     python3 xuong/am.py <thư mục tạm> <ra.wav> [số cảnh đầu cần trộn]
 Đọc giong.flac, phim.json và danh sách tiếng `AM` trong <thư mục tạm>/am.json: [cảnh, giây trong cảnh, tên tiếng, âm lượng dB].
-Tên tiếng là mã trong kho ("AT08", "AT08:2.3"); mã nhạc ("NN01") thì chạy suốt phim. Tên cũ (sao, gio, tom…) vẫn dùng được."""
+Tên tiếng là mã trong kho ("AT08", "AT08:2.3"); mã nhạc ("NN01") chạy từ cảnh đó tới mốc nhạc kế tiếp (cảnh 0 = từ đầu phim). Tên cũ (sao, gio, tom…) vẫn dùng được."""
 import sys, json, pathlib, subprocess, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt
 SR = 48000; R = np.random.default_rng(7); T = lambda d: np.arange(int(d * SR)) / SR
@@ -42,10 +42,11 @@ def kho(ma, dai=None):                                     # tiếng có sẵn t
 def main(d, ra, so=None):
     d = pathlib.Path(d); P = json.loads((d / 'phim.json').read_text('utf8')); C = P['canh'][:so]; dai = C[-1]['a'] + C[-1]['d']; n = int(dai * SR)
     g, sr = sf.read(d / 'giong.flac'); g = g if g.ndim == 1 else g.mean(1); v = np.zeros(n); v[:min(n, len(g))] = g[:n]
-    s = np.zeros(n); nen = None
-    for c, t, ten, db in json.loads((d / 'am.json').read_text('utf8')):
-        if ten[:2] == 'NN': q = kho(ten); nen = np.tile(q, n // len(q) + 1)[:n] * bao(n, .02, .3) * 10 ** (db / 20); continue      # nhạc nền cả phim
-        if c > len(C): continue
+    s = np.zeros(n); nen = None; ds = json.loads((d / 'am.json').read_text('utf8')); NH = sorted([(C[c - 1]['a'] + t if c else 0, ten, db) for c, t, ten, db in ds if ten[:2] == 'NN' and c <= len(C)])
+    for j, (a, ten, db) in enumerate(NH):                    # nối các đoạn nhạc, chồng mờ 0,35 giây
+        b = min(n, int((NH[j + 1][0] + .35) * SR)) if j + 1 < len(NH) else n; a = int(a * SR); q = kho(ten); q = np.tile(q, (b - a) // len(q) + 1)[:b - a]; nen = np.zeros(n) if nen is None else nen; nen[a:b] += q * bao(b - a, .05 if a == 0 else .35, .35) * 10 ** (db / 20)
+    for c, t, ten, db in ds:
+        if ten[:2] == 'NN' or c > len(C): continue
         k = C[c - 1]; ham = ten.split(':'); so_ = [k['d'] if a == 'canh' else float(a) for a in ham[1:]]; q = kho(ham[0], *so_) if ham[0][:2] == 'AT' else globals()[ham[0]](*so_); i = int((k['a'] + t) * SR); m = min(len(q), n - i); s[i:i + m] += q[:m] * 10 ** (db / 20)
     e = np.sqrt(np.convolve(v[::48] ** 2, np.ones(200) / 200, 'same')); e = np.repeat(np.clip(e / .05, 0, 1), 48)[:n]; e = np.pad(e, (0, n - len(e)))
     x = v + (s * 10 ** (-3.5 * e / 20) + (nhac(dai) * 10 ** (-17 / 20) if nen is None else nen) * 10 ** (-5 * e / 20)); x[-int(.25 * SR):] *= np.linspace(1, 0, int(.25 * SR)); sf.write(d / 'tron.wav', x / max(1, np.abs(x).max()) * .9, SR)

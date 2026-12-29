@@ -20,8 +20,8 @@ Tiến hoá giả tưởng hài: ném một con vật thật vào chỗ nó khô
 | `tai-san/giong-ke/` | Giọng kể của kênh này: Hải Đăng, chủ kênh duyệt 29/12/2026 |
 | `tai-san/giong-bi/` | Giọng Bi, chép nguyên từ `bi-video` |
 | `cong-cu/` | Bộ đọc giọng, chép nguyên từ `bi-video` |
-| `xuong/` | Tách kịch bản, đọc lời, canh cảnh, tiếng động, ghép phim |
-| `xuong/may/` | Máy quay 3D: sinh vật, giếng, làng, chữ trên hình |
+| `xuong/` | Tách kịch bản, đọc lời, canh cảnh, đặt tiếng, ghép phim |
+| `xuong/may/` | Máy quay 3D, đạo diễn cảnh, chữ trên hình |
 | `ghi-chu/loai-cho-muon.md` | Loài cho mượn của tập 6–10 và nguồn |
 | `ghi-chu/canva-va-youtube.md` | Canva Pro làm được gì, luật YouTube cần nhớ |
 
@@ -29,20 +29,27 @@ Tiến hoá giả tưởng hài: ném một con vật thật vào chỗ nó khô
 
 ```sh
 sh cong-cu/vieneu/scripts/install.sh --with-asr --asr-model small      # cài một lần
-P=phim/tap-01-thuong-luong; T=/tmp/t01
-python3 xuong/tach.py $P $T                                            # kịch bản -> lời đọc, seo.json
-VIENEU_DIR=cong-cu/vieneu/scripts GIONG=giong-ke ~/.vieneu-tts/venv/bin/python xuong/doc.py $T
-python3 xuong/tach.py $P $T                                            # canh cảnh theo giọng thật, ra canh.csv, phu-de.srt
 (cd xuong/may && npm install)                                          # cài một lần
-node xuong/may/quay.mjs $P $T/phim.json $T/khung --w 1080              # quay hình; xem thử nhanh: --mau 3
-cp $P/am.json $T/ && ~/.vieneu-tts/venv/bin/python xuong/am.py $T $T/phim.wav
-sh xuong/ghep.sh $T/khung $T/phim.wav "Tap 1.mp4"
+sh xuong/lam-tap.sh phim/tap-02-ho-ly /tmp/t02 "Tap 2.mp4"             # kịch bản -> đọc lời -> đặt tiếng -> quay -> ghép
 ```
 
-Diễn xuất và máy quay từng cảnh nằm trong `phim/tap-XX-…/canh.js`, tiếng động trong `am.json`. Hiện mới dựng hình cảnh 1–4 của tập 1; quay riêng bằng `--canh 1-4` và thêm số `4` ở cuối lệnh `am.py`.
-
-Bỏ `GIONG=giong-ke` thì đọc bằng giọng Bi. Sửa vài câu rồi chạy lại: chỉ câu đổi mới đọc lại. Máy 2 nhân đọc một tập mất khoảng 10 phút.
+Từng bước nằm trong `xuong/lam-tap.sh`. Sửa vài câu rồi chạy lại thì chỉ câu đổi mới đọc lại (xóa `giong.json` trong thư mục tạm trước), sửa vài cảnh thì xóa khung của cảnh đó rồi chạy lại.
+Máy 2 nhân không có card hình: đọc lời một tập khoảng 10 phút, quay khoảng 15–25 phút. Phim 24 hình một giây.
 Tệp tiếng và MP4 không để trong repo vì nặng.
+
+### Đạo diễn một cảnh
+
+Mỗi cảnh là một dòng trong `phim/tap-XX-…/canh.js`, `xuong/may/dao-dien.js` lo phần còn lại:
+
+```js
+{b:'BC05',                                                     // bối cảnh trong kho, hoặc ['#trời','#chân trời','#đất']
+ v:[['SV11', 0,.92,.25, .8, 0, 'vaoT nhun@.2', {ic:[['?',.35]]}]],  // diễn viên: mã, x, y, z, cỡ, quay, động tác @lúc, biểu tượng
+ c:'toan:0 / gan:0:.85@.4',                                    // máy quay: kiểu : theo diễn viên số mấy : độ lấp @lúc cắt
+ h:'bui rung@.3 chop@.3', ten:['HỒ LY','CHÍN ĐUÔI']}           // hiệu ứng; tên quái vật hiện to
+```
+
+Con vật dở dang (cáo năm đuôi, dê đuôi rắn, chó ba đầu…) nằm trong `tai-san/kho/lai.js`. Thẻ giấy lấy thẳng từ cột nhãn của kịch bản. Tiếng động đặt tự động theo động tác bằng `xuong/goi-am.py`; muốn thêm bớt riêng thì viết `am-rieng.json` trong thư mục tập.
+Xem thử nhanh: `node xuong/may/quay.mjs <tập> <phim.json> /tmp/xem --w 360 --mau 2 --canh 5-9`.
 
 ## Dùng kho tài sản
 

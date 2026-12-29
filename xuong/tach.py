@@ -41,6 +41,7 @@ for i, (c, g) in enumerate(zip(C, G)):
 with open(tap / 'canh.csv', 'w', encoding='utf-8-sig', newline='') as f:
     w = csv.writer(f); w.writerow(['Cảnh', 'Đoạn', 'Bắt đầu (giây)', 'Dài (giây)', 'Hình', 'Nhãn trên màn hình', 'Lời đọc'])
     for i, c in enumerate(C, 1): w.writerow([i, c['doan'], round(c['bat_dau'], 1), round(c['ket_thuc'] - c['bat_dau'], 1), c['hinh'], ' / '.join(c['nhan']), c['loi']])
-K30 = lambda s: round(s * 30)
-(tam / 'phim.json').write_text(json.dumps(dict(fps=30, ten=K['ten'], canh=[dict(a=K30(c['bat_dau']) / 30, d=(K30(c['ket_thuc']) - K30(c['bat_dau'])) / 30, n=K30(c['ket_thuc']) - K30(c['bat_dau'])) for c in C], chu=[dict(a=round(a, 3), b=round(b, 3), chu=q) for a, b, q in S]), ensure_ascii=False), 'utf8')
+FPS = 24                                           # 24 hình một giây như phim chiếu rạp, quay nhanh hơn 30
+K30 = lambda s: round(s * FPS)
+(tam / 'phim.json').write_text(json.dumps(dict(fps=FPS, ten=K['ten'], canh=[dict(a=K30(c['bat_dau']) / FPS, d=(K30(c['ket_thuc']) - K30(c['bat_dau'])) / FPS, n=K30(c['ket_thuc']) - K30(c['bat_dau']), nhan=c['nhan']) for c in C], chu=[dict(a=round(a, 3), b=round(b, 3), chu=q) for a, b, q in S]), ensure_ascii=False), 'utf8')
 dai = C[-1]['ket_thuc']; print(f'dài {int(dai // 60)}:{dai % 60:04.1f}', '' if 120 <= dai <= 175 else '⚠ ngoài khoảng 2:00–2:55')

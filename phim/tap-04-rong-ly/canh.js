@@ -1,0 +1,40 @@
+// Tập 4 · Rắn thành rồng thời Lý
+import {tap,cot} from '/xuong/may/dao-dien.js';import {trun,mon,ruongLua,nuocDang} from '/tai-san/kho/lai.js';
+const R=o=>trun({da:'ran',...o}),MB='BC20',BM='BC22';
+const HD=mon('DC07',{dong:[['Thân uốn như sóng',8],['Mào như ngọn lửa',7],['Đi cùng sấm sét',9],['Gọi được mưa',9]]});
+export const THE=null;
+export const CANH=tap([
+{b:MB,v:[[R({kieu:'dung',ha:.5,vui:-.6,toMat:1.15}),0,.6,.6,1,0,'len:1.2 gio:.55',{ic:[['!',.3]]}]],c:'lao',h:'net rung:.05'},
+{b:MB,v:[[R({kieu:'cuon',vui:-.6,toMat:1.1}),0,1.1,.6,1,0,'run:1.4 bay:.12',{ic:[['giot',.2]]}]],c:'gan',h:'tuyet'},
+{b:MB,v:[[R({kieu:'uon',vui:-.7,toMat:1.2,ha:.2}),0,1.4,.6,1.2,0,'run:.8',{ic:[['?',.1,-.5],['?',.4,.5]]}]],c:'can:0:.95',h:'mua'},
+{b:BM,v:[['SV25',0,2.0,.6,1.0,.4,'quaP:.6 bay',{toi:'#1a1838'}]],c:'gan',h:'chop'},
+{b:BM,v:[[R({kieu:'roi',v:1.6,ha:.6,vui:-.8,toMat:1.2}),0,2.0,1.2,1,0,'gio:.35',{ic:[['!',.15],['...',.55]]}]],c:'gan',h:'net'},
+{b:BM,v:[['DC05',0,.75,.0,.95,0,'bay:.05'],['DC23',0,.25,.4,2.0,0,'bay:.05'],[R({kieu:'cuon',vui:.6}),0,1.68,.25,.55,0,'vaoP nhun@.2',{ic:[['?',.35]]}]],c:'gan:0+2:1.1 / gan:2:.7@.5'},
+{b:'BC21',v:[['SV26',0,2.0,1.6,1.4,.35,'bay']],c:'gan',h:'la:#9fc85a'},
+{b:'BC21',v:[['SV26',0,2.0,1.6,1.25,1.0,'quaP:.8 bay:.12']],c:'giua:0:1.1',h:'la:#9fc85a'},
+{b:'BC21',v:[['SV26',0,2.1,1.2,1.0,1.1,'quaP:1.4 bay:.10',{ic:[['sao',.45]]}]],c:'dich:0:.8',h:'net'},
+{b:BM,v:[[R({kieu:'ngang',vui:.8,A:1.1}),0,1.9,1.0,1,0,'bay:.12',{ic:[['!',.55]]}]],c:'gan',h:''},
+{b:BM,v:[[R({kieu:'ngang',vui:.1,A:1.1,khep:1}),0,1.9,1.0,1,0,'bay:.10',{ic:[['z',.1,-.9],['z',.35,-.8]]}]],c:'gan',h:'toi:.18'},
+{b:MB,v:[['HU15',.35,.2,.2,1.3,0,'moc'],[R({kieu:'ngang',vui:-.8,ha:.5,toMat:1.2}),-.1,1.0,1.0,.85,0,'giat@.3',{ic:[['!',.32]]}]],c:'gan:0+1',h:'chop:#eaf6ff@.28 rung:.12@.28 mua'},
+{b:MB,v:[[R({kieu:'dung',vui:-.3,khep:.3}),0,1.6,.6,1,0,'run:.4',{mau:'#5a4a40',ic:[['...',.3]]}]],c:'gan',h:'khoi:#c9c4bc'},
+{b:'BC06',v:[['SV27',0,1.2,.5,1.3,.5,'boi']],c:'gan',h:'bot'},
+{b:'BC06',v:[['SV27',0,1.75,.2,1.15,.4,'boi giat:.25']],c:'gan:0:1.0',h:'bot chop:#8fe8ff@.2',ve:cot([['Cá chình',860,'#2fa8e0','860 V'],['Ổ điện',220,'#f0b02a','220 V']])},
+{b:MB,v:[[R({kieu:'dung',vui:-.2,ha:.4,mao:.7}),-.55,1.5,.8,.9,.4,'giat:.5@.3 dam:.5@.3'],['HU15',.75,.6,.2,.95,0,'moc@.35 raP:2@.72']],c:'gan:0+1',h:'chop:#bff0ff@.35 chop:#bff0ff@.5 rung:.10@.35 net@.35'},
+{b:MB,v:[[R({kieu:'cuon',vui:-.5,mao:1.6}),0,1.1,.6,1,0,'giat:.22',{ic:[['vo',.35]]}]],c:'gan',h:''},
+{b:'BC25',v:[['SV28',0,1.0,1.2,1.3,.5,'boi']],c:'gan',h:'bot'},
+{b:'BC25',v:[['SV28',-.2,.9,1.2,1.15,.7,'nhun:.03 ngua:.2',{}]],c:'gan:0:.85',h:'bot'},
+{b:BM,v:[[R({kieu:'ngang',vui:.6,ha:.3,R:.17}),0,2.0,1.0,1,0,'phong:1.25:1.2 run:.4@.4'],['DC23',-1.0,1.5,1.3,.9,0,'phong:.2:1.4']],c:'gan:0:.82',h:'mua@.5'},
+{b:MB,v:[[R({kieu:'uon',vui:-.5,khep:.5}),0,1.5,.6,1.15,0,'run',{ic:[['giot',.1,-.6],['giot',.3,.6],['gian',.5]]}],['HU01',0,1.2,1.6,.7,0,'moc@.2']],c:'gan:0:1.1',h:'mua net'},
+{b:ruongLua(),v:[['NG01',-.35,0,2.6,1.05,.2,'nhay:.16:.5',{ic:[['tim',.4]]}]],c:'gan:0:.75',h:'mua'},
+{b:BM,v:[['DC23',0,1.0,.8,1.7,0,'bay:.05'],[R({kieu:'cuon',vui:-.4,khep:.45}),0,1.5,.85,.8,0,'dua:.08:1.6',{ic:[['giot',.15],['gian',.5]]}]],c:'gan:0+1'},
+{b:BM,v:[[R({kieu:'dung'}),0,2.0,1.0,1,0,'nhun',{den:.36}],[R({kieu:'dung',chan:2,mao:.5}),0,2.0,1.0,1.05,0,'nhun',{tu:.36,den:.68}],[R({kieu:'dung',chan:4,mao:.8,vui:.8}),0,2.0,1.0,1.1,0,'nhun',{tu:.68}]],c:'gan:2',h:'chop@.36 chop@.68 sao@.68'},
+{b:BM,v:[['DC23',0,1.15,.8,1.7,0,'bay:.07'],[R({kieu:'ngang',chan:4,mao:.8,vui:1}),0,1.85,.9,.85,0,'bay:.07',{ic:[['tim',.4]]}]],c:'gan:0+1',h:'bui'},
+{b:'BC19',v:[['NG01',-.55,0,1.4,1.05,.3,'gat:.10:1.5',{ic:[['giot',.2]]}],['NG03',.5,0,1.2,1.05,-.2,'ngua:.2',{ic:[['?',.45]]}]],c:'gan:0+1',h:'khoi'},
+{b:MB,v:[['SV25',0,2.6,.4,1.15,0,'xuong:.8 bay',{}]],c:'gan',h:'net mua chop@.3 rung:.08@.3'},
+{b:ruongLua({mua:1}),v:[['NG01',-.6,0,2.4,1.0,.3,'ngua:.25 nhay:.14:.5'],['NG03',.55,0,2.4,1.0,-.2,'ngua:.25 nhay:.12:.6',{ic:[['tim',.45]]}]],c:'gan:0+1',h:'mua chop@.1'},
+{b:'BC05',v:[[HD,0,.1,1.6,1.15,0,'moc']],c:'gan:0:1.62'},
+{b:BM,v:[['SV25',0,1.9,.9,1.1,0,'moc bay:.10']],c:'gan',h:'chop:#fff2b0@.5 sao@.5 rung@.5',ten:['RỒNG','THỜI LÝ'],ten0:.62},
+{b:'BC23',v:[['SV25',0,2.6,1.6,1.1,.6,'bay:.12']],c:'gan',h:'bui'},
+{b:'BC23',v:[['SV25',.25,1.7,1.8,.9,.5,'len:1.5 bay:.12']],c:'lao',h:'bui'},
+{b:'BC14',v:[[R({kieu:'cuon',vui:.2,khep:.5}),0,.05,.8,1,0,'run:.4@.3',{ic:[['z',.3]]}]],c:'gan',h:'toi:.12'},
+{b:BM,v:[[R({kieu:'ngang',chan:4,mao:.9,rau:1.2,vui:.2,khep:1}),0,2.0,1.0,1,0,'bay:.12',{ic:[['giot',.45,-.8]]}]],c:'gan',h:'bui'}]);
