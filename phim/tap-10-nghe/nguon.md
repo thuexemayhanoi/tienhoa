@@ -14,5 +14,5 @@ Nghê là linh vật: phim chỉ đùa con chó nhà, tới khi thành nghê th�
 
 ## Chỗ dễ nói sai
 
-- Tê tê là loài thú duy nhất có vảy, vảy bằng chất sừng: đọc ở National Geographic lúc nghiên cứu, **chưa lưu lại đường dẫn**. Phim có câu nhắc đừng mua vảy tê tê.
+- Tê tê là loài thú duy nhất có vảy, vảy bằng chất sừng: <https://www.worldanimalprotection.org/latest/blogs/facts-about-pangolins/>. Vảy không có tác dụng chữa bệnh được chứng minh: <https://www.nationalgeographic.com/animals/mammals/group/pangolins/>. Đã đối chiếu 30/12/2026. Phim có câu nhắc đừng mua vảy tê tê.
 - "Dai" (chống nứt) khác "cứng". Kịch bản nói dai hơn khoảng 3.000 lần.

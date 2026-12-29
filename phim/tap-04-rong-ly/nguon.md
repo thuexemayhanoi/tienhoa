@@ -13,5 +13,5 @@ Năm 1010 vua Lý Thái Tổ dời đô về Đại La và đổi tên thành Th
 
 ## Chỗ dễ nói sai
 
-- Tầm bắn nước của cá mang rổ (thường khoảng 1,5 m, giỏi thì 2–3 m) lấy từ kiến thức chung và mục kỷ lục Guinness, **chưa mở được trang gốc**. Nên kiểm lại trước khi đăng.
+- Tầm bắn nước của cá mang rổ: khoảng 150 cm theo Georgia Aquarium <https://www.georgiaaquarium.org/?p=1519>; xa nhất 2–3 m theo Guinness <https://guinnessworldrecords.com/world-records/70707-farthest-range-for-an-archer-fish>. Đã đối chiếu 30/12/2026.
 - Rồng là linh vật: phim chỉ đùa con rắn, không đùa rồng.

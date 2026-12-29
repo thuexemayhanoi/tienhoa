@@ -14,5 +14,5 @@ Hô-me tả Chimera trong Iliad quyển 6: trước sư tử, sau rắn, giữa 
 
 ## Chỗ dễ nói sai
 
-- Thí nghiệm sư tử giả đeo bờm sẫm và bờm nhạt: West và Packer 2002, Science 297. **Viết theo kiến thức chung, chưa mở trang gốc**.
+- Thí nghiệm sư tử giả đeo bờm sẫm và bờm nhạt: West và Packer 2002, Science 297. Bản tóm tắt của nhóm nghiên cứu: sư tử đực cả năm lần đều lại gần con bờm nhạt <https://lioncenter.umn.edu/our-work/mane-research>, <https://www.newswise.com/articles/a-mane-is-a-pain-but-worth-it-for-male-lions>. Đã đối chiếu 30/12/2026.
 - "Chimera" trong sinh học là cơ thể mang tế bào của hai cá thể khác nhau.

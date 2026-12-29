@@ -12,6 +12,6 @@ Lạc Long Quân hóa phép ra thuyền để trị Ngư Tinh: đối chiếu qu
 
 ## Chỗ dễ nói sai
 
-- Cú đấm của tôm tít 23 m/s: Patek, Korff, Caldwell 2004, Nature, doi 10.1038/428819a. **Chưa mở trang gốc**, con số được trích lại rất rộng rãi.
-- Hình nộm mực trộn nhớt (pseudomorph): Derby 2014, Marine Drugs, doi 10.3390/md12052700. **Chưa mở trang gốc**.
+- Cú đấm của tôm tít 23 m/s: Patek, Korff, Caldwell 2004, Nature, doi 10.1038/428819a. Con số nằm trong bản tin của chính nhóm nghiên cứu ở Berkeley: <https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml>. Đã đối chiếu 30/12/2026.
+- Hình nộm mực trộn nhớt (pseudomorph): cục mực trộn nhớt giữ hình lâu, cá vồ nhầm vào cục mực: <https://en.wikipedia.org/wiki/Cephalopod_ink> và thí nghiệm của Wood 2010 <https://ui.adsabs.harvard.edu/abs/2010JEMBE.388...20W>. Cỡ "bằng thân mình" được ghi trực tiếp ở bạch tuộc: <https://scholarspace.manoa.hawaii.edu/server/api/core/bitstreams/686d1325-7e9d-4cc0-9362-dc67556eb821/content>. Đã đối chiếu 30/12/2026.
 - Rết và tôm tít không gần nhau; phim chỉ nói "mượn".

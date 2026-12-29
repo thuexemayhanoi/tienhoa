@@ -12,5 +12,5 @@ Truyện Mộc tinh kể cây chiên đàn sống lâu hóa yêu tinh, dân lậ
 
 ## Chỗ dễ nói sai
 
-- Nấm mật ở rừng Malheur, bang Oregon rộng khoảng 9–10 km², tuổi ước hơn 2.000 năm: đọc ở Scientific American và Oregon Encyclopedia lúc nghiên cứu, **chưa lưu lại đường dẫn bài gốc**.
+- Nấm mật ở rừng Malheur, bang Oregon rộng khoảng 9–10 km², tuổi ước hơn 2.000 năm: 2.385 mẫu Anh, tức khoảng 9,65 km², theo Oregon Encyclopedia <https://www.oregonencyclopedia.org/articles/humongous-fungus-armillaria-ostoyae/>; tuổi ước 2.000–8.000 năm theo nhà bệnh cây của Sở Lâm nghiệp Mỹ <https://opb.org/television/programs/ofg/segment/oregon-humongous-fungus>. Đã đối chiếu 30/12/2026.
 - Bọ que cái tự đẻ không cần đực đúng với nhiều loài, không phải mọi loài. Kịch bản nói "ở nhiều loài".
