@@ -1,0 +1,17 @@
+{
+  "ten": "Giọng MC Bi",
+  "trang_thai": "ĐÃ DUYỆT 2026-12-26 (Giọng B: trẻ 14-20 tuổi, ấm, rõ chữ; nhanh thêm 5% rồi thêm 10% nữa theo yêu cầu cùng ngày)",
+  "dung_cho": "Người kể duy nhất của toàn kênh Bi Đến Rồi, xưng là Bi",
+  "nguon": {
+    "cong_cu": "VieNeu-TTS v3 Turbo (Apache-2.0, chạy offline trên CPU)",
+    "pha_giong": {"Adam bựa": 0.61, "Ngọc Huyền": 0.39},
+    "nhip_theo": "Adam bựa",
+    "temperature": 0.85,
+    "precision": "fp32",
+    "seed": [19, 3, 7, 31, 43, 58]
+  },
+  "chuan": {"f0_hz": 178, "lech_f0_toi_da_nua_cung": 1.0, "giong_mau_toi_thieu": 0.80, "sai_loi_toi_da": 0.12, "chu_moi_giay": 5.08},
+  "nghi_giay": {"giua_cau": 0.30, "giua_doan": 0.55, "trong_cau_toi_da": 0.42},
+  "am": {"day_210hz_db": 2.6, "vang_phong_db": -20, "lufs": -15},
+  "ghi_chu": "Giọng pha từ hai giọng tổng hợp có sẵn, không sao chép người thật nào. Ghi nhãn giọng AI trong mô tả video."
+}

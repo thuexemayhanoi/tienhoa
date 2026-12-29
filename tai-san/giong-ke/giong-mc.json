@@ -1,0 +1,17 @@
+{
+  "ten": "Giọng kể Tiến Hóa",
+  "trang_thai": "CHỜ CHỦ KÊNH DUYỆT (29/12/2026)",
+  "dung_cho": "Một người kể duy nhất, giọng nam, cho toàn kênh",
+  "nguon": {
+    "cong_cu": "VieNeu-TTS v3 Turbo (Apache-2.0, chạy offline trên CPU)",
+    "pha_giong": {"Quốc Tuấn": 1.0},
+    "nhip_theo": "Quốc Tuấn",
+    "temperature": 0.85,
+    "precision": "fp32",
+    "seed": [19, 3, 7, 31, 43, 58]
+  },
+  "chuan": {"f0_hz": 150, "lech_f0_toi_da_nua_cung": 1.6, "giong_mau_toi_thieu": 0.75, "sai_loi_toi_da": 0.12, "chu_moi_giay": 5.08},
+  "nghi_giay": {"giua_cau": 0.30, "giua_doan": 0.55, "trong_cau_toi_da": 0.42},
+  "am": {"day_210hz_db": 2.0, "vang_phong_db": -22, "lufs": -15},
+  "ghi_chu": "Tốc độ lấy đúng của giọng Bi (5,08 chữ/giây). Giọng tổng hợp có sẵn, không sao chép người thật. Ghi nhãn giọng AI trong mô tả video."
+}
