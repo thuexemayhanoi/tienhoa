@@ -1,0 +1,9 @@
+<!DOCTYPE html><meta charset="utf-8"><style>body{margin:0;background:#000}</style><script type="importmap">{"imports":{"three":"/xuong/may/node_modules/three/build/three.module.js","three/addons/":"/xuong/may/node_modules/three/examples/jsm/"}}</script><script type="module">
+import {taoMay} from '/xuong/may/the-gioi.js';import {napChu,phuDe,the} from '/xuong/may/chu.js';
+const Q=new URLSearchParams(location.search),{CANH,THE}=await import(`/phim/${Q.get('tap')}/canh.js`),P=await(await fetch('/phim.json')).json();await napChu();
+const w=+Q.get('w')||720,h=Math.round(w*16/9),W=1080,H=1920,{r,env}=taoMay(w,h),c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),b=document.createElement('canvas');b.width=270;b.height=480;const y=b.getContext('2d');let so=0,K;
+window.khung=(i,t)=>{const q=P.canh[i-1],d=q.d;if(so!==i){K=CANH[i](env);so=i;}K.ve(t,d);r.toneMappingExposure=K.phoi||1.05;r.render(K.scene,K.cam);
+ x.imageSmoothingQuality='high';x.drawImage(r.domElement,0,0,W,H);y.filter='brightness(.72) contrast(1.9) blur(7px)';y.drawImage(r.domElement,0,0,270,480);x.globalCompositeOperation='screen';x.globalAlpha=.34;x.drawImage(b,0,0,W,H);x.globalAlpha=1;x.globalCompositeOperation='source-over';
+ let g=x.createRadialGradient(W/2,H*.47,H*.26,W/2,H*.5,H*.66);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(4,3,10,.62)');x.fillStyle=g;x.fillRect(0,0,W,H);
+ for(const[a,k,n,o]of THE[i]||[])the(x,W,H,n,t-a*d,k*d+.2,o||{});const T=q.a+t;phuDe(x,W,H,P.chu.find(z=>T>=z.a&&T<z.b),T);return c.toDataURL('image/jpeg',.93);};window.xong=1;
+</script>

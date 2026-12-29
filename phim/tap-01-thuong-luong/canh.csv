@@ -1,38 +1,38 @@
 ﻿Cảnh,Đoạn,Bắt đầu (giây),Dài (giây),Hình,Nhãn trên màn hình,Lời đọc
 1,mo,0.0,2.1,"Lươn rơi tự do xuống miệng giếng, nhìn từ đáy lên",LƯƠN ĐỒNG / dài 40 cm,Một con lươn đồng vừa rơi xuống giếng làng.
-2,mo,2.1,2.2,"Tùm. Bóng tối, một vệt sáng tròn trên cao",GIẾNG LÀNG / sâu 10 mét,"Sâu mười mét, tối như mực, không đường lên."
-3,mo,4.2,2.7,Cận mặt lươn ngơ ngác,ĐÓI? NGẠT? BUỒN?,"Theo bạn, nó sẽ chết đói, chết ngạt, hay chết vì buồn?"
+2,mo,2.1,2.1,"Tùm. Bóng tối, một vệt sáng tròn trên cao",GIẾNG LÀNG / sâu 10 mét,"Sâu mười mét, tối như mực, không đường lên."
+3,mo,4.2,2.8,Cận mặt lươn ngơ ngác,ĐÓI? NGẠT? BUỒN?,"Theo bạn, nó sẽ chết đói, chết ngạt, hay chết vì buồn?"
 4,mo,6.9,2.7,Bóng khổng lồ lướt qua miệng giếng,VÀI TRIỆU NĂM SAU,"Không. Vài triệu năm nữa, cả cái làng này phải né nó."
-5,luat,9.6,4.0,"Lươn ngoi lên đớp khí, bong bóng",THỞ KHÍ TRỜI / có thật,"Chuyện ngạt thì khỏi lo. Lươn đồng thở được khí trời, cứ ngoi lên đớp một ngụm là xong."
+5,luat,9.6,4.1,"Lươn ngoi lên đớp khí, bong bóng",THỞ KHÍ TRỜI / có thật,"Chuyện ngạt thì khỏi lo. Lươn đồng thở được khí trời, cứ ngoi lên đớp một ngụm là xong."
 6,luat,13.6,4.2,"Ba con nhái, rồi hai, rồi không còn con nào",THỨC ĂN: HẾT,"Cái nó thiếu là đồ ăn. Dưới giếng có đúng ba con nhái, và tối qua nó chén sạch rồi."
-7,luat,17.8,6.4,"Quầy gỗ có biển hiệu, kệ đầy bộ phận động vật",QUẦY MƯỢN ĐỒ / của tự nhiên,Vậy thì dẫn nó ra quầy mượn đồ của tự nhiên. Luật ở đây có hai điều. Đồ phải của loài có thật. Và món nào cũng có tác dụng phụ.
-8,mon1,24.2,2.8,Cá mù trắng hồng bơi trong hang,MÓN 1: CÁ MÙ MEXICO,"Món thứ nhất, mượn của cá mù Mexico: bỏ luôn đôi mắt."
+7,luat,17.9,6.4,"Quầy gỗ có biển hiệu, kệ đầy bộ phận động vật",QUẦY MƯỢN ĐỒ / của tự nhiên,Vậy thì dẫn nó ra quầy mượn đồ của tự nhiên. Luật ở đây có hai điều. Đồ phải của loài có thật. Và món nào cũng có tác dụng phụ.
+8,mon1,24.3,2.8,Cá mù trắng hồng bơi trong hang,MÓN 1: CÁ MÙ MEXICO,"Món thứ nhất, mượn của cá mù Mexico: bỏ luôn đôi mắt."
 9,mon1,27.1,5.0,"Đồng hồ năng lượng, kim tụt 15%","VIỆC NHÌN / 15% năng lượng, ở cá con","Nghe dại, nhưng tính cả rồi đấy. Ở cá con, riêng việc nhìn đã ngốn tới mười lăm phần trăm năng lượng lúc nghỉ."
 10,mon1,32.1,1.7,Mắt lươn mờ dần rồi biến mất,CẮT!,Dưới giếng có gì mà nhìn? Cắt!
 11,mon1,33.8,3.5,"Lươn cuộn quanh cái gàu, tim bay",TÁC DỤNG PHỤ,Tác dụng phụ: nó vừa đem lòng yêu cái gàu múc nước. Yêu suốt ba tuần.
-12,mon2,37.3,3.0,Kỳ giông hang trắng nằm im dưới đáy hang,MÓN 2: KỲ GIÔNG HANG,"Vẫn đói. Món thứ hai, mượn của kỳ giông hang, bậc thầy nằm im."
+12,mon2,37.2,3.1,Kỳ giông hang trắng nằm im dưới đáy hang,MÓN 2: KỲ GIÔNG HANG,"Vẫn đói. Món thứ hai, mượn của kỳ giông hang, bậc thầy nằm im."
 13,mon2,40.3,4.8,"Lịch lật từng năm, con vật không nhúc nhích",2.569 NGÀY / vẫn đúng chỗ cũ,"Các nhà khoa học từng đánh dấu một con. Hơn bảy năm sau quay lại, nó vẫn ở đúng chỗ cũ. Bảy năm!"
-14,mon2,45.1,3.1,"Người nằm ườn trên võng, dép bay tới",CHỦ NHẬT,"Bạn nằm ườn một ngày chủ nhật, đã bị mẹ gọi dậy ba lần."
-15,mon2,48.2,3.4,Lươn nằm thẳng đơ như khúc củi,CHẾ ĐỘ TIẾT KIỆM,"Lươn ta học theo, nằm im thin thít, nhịn ăn hết năm này qua năm khác."
-16,mon2,51.6,3.4,Cây sào thò xuống chọc chọc,TÁC DỤNG PHỤ,"Tác dụng phụ: im quá, dân làng tưởng khúc củi, thò sào xuống khều."
-17,mon3,55.0,3.7,Cá myxin cuộn mình trong nước sâu,MÓN 3: CÁ MYXIN,"Bị khều là phải có vũ khí. Món thứ ba, mượn của cá myxin: súng nhớt."
-18,mon3,58.7,5.4,"Cá mập đớp, nhớt nở phồng đầy miệng, nhả ra",NỞ 10.000 LẦN / chưa tới nửa giây,"Con này bị cá mập đớp là xả nhớt. Chưa tới nửa giây, nhớt nở gấp mười nghìn lần, cá mập nghẹn họng phải nhả ra."
-19,mon3,64.1,4.8,"Lươn xả nhớt, sào tuột, gàu tuột, bác trưởng thôn trượt dài",PHỤT!,"Lươn vốn đã trơn, giờ thêm món này thì thôi rồi. Phụt! Cây sào tuột. Cái gàu tuột. Bác trưởng thôn cũng tuột."
-20,mon3,68.9,3.7,Múc gàu nước đặc sệt kéo sợi,TÁC DỤNG PHỤ,Tác dụng phụ: nước giếng đặc như chè bột sắn. Cả làng chuyển sang dùng nước máy.
-21,doi,72.6,6.2,"Lươn lớn dần, nằm chật đáy giếng",CÁI → ĐỰC / chuyện có thật,"Yên thân rồi, nó tha hồ lớn. Và khúc này khỏi mượn của ai. Phần lớn lươn đồng lúc nhỏ là con cái, lớn lên lại hóa thành con đực."
-22,doi,78.8,3.6,"Lươn soi mình xuống mặt nước, ngạc nhiên",VÀI THÁNG LÀ XONG,"Thật trăm phần trăm, mất có vài tháng. Vừa quen làm mẹ, đùng một cái thành bố."
-23,mon4,82.4,7.0,Sa giông đực xòe mào răng cưa dọc lưng,MÓN 4: SA GIÔNG MÀO,"Mà đã là đực thì phải có cái để khoe. Món thứ tư, mượn của sa giông mào: cứ tới mùa cưới, con đực lại mọc một cái mào răng cưa chạy dọc lưng."
-24,mon4,89.4,1.7,"Lươn mọc mào, tạo dáng, đèn sân khấu bật",ĐẸP TRAI +100,"Mào lên một phát, bảnh hẳn ra."
-25,mon4,91.1,3.6,"Đèn tắt, giếng trống không, tiếng dế",TÁC DỤNG PHỤ,Tác dụng phụ: dưới giếng có mỗi mình nó. Khoe với ai? Khoe với cái gàu à?
-26,mon5,94.8,6.4,Lươn con mới nở có đôi vây ngực to,VÂY NGỰC / lươn con có thật,"Phải lên bờ thôi! Mà lên bằng gì? Bất ngờ chưa: lươn con mới nở vốn có một đôi vây, chừng hai tuần là rụng mất. Lần này nó giữ lại."
-27,mon5,101.2,6.8,Cá Polypterus chống vây đi trên cát,"MÓN 5: CÁ ĐI BỘ / Polypterus, châu Phi","Rồi mượn bài tập của một loài cá châu Phi. Người ta nuôi cá con trên cạn gần một năm, lớn lên nó chống vây đi khéo hơn hẳn anh em dưới nước."
-28,mon5,108.0,3.8,"Vây hóa mầm, mầm hóa chân, tua nhanh nhiều thế hệ",4 CÁI CHÂN / giả tưởng,"Đời này tập, đời sau tập tiếp. Hai cái vây, bốn cái mầm, rồi bốn cái chân."
-29,mon5,111.7,5.4,"Chân trước bám miệng giếng, chân sau còn dưới đáy",TÁC DỤNG PHỤ,"Tác dụng phụ: thân nó giờ dài sáu mét. Chân trước đã lên tới miệng giếng, chân sau còn đang hỏi: ủa, mình đi đâu thế?"
-30,lat,117.2,2.9,"Mưa trắng trời, nước tràn miệng giếng",MÙA LŨ,"Đúng lúc đó, lũ về. Nước ngập giếng, ngập luôn cả đường làng."
-31,lat,120.0,4.6,Bóng dài trườn qua cổng làng ra sông,RA SÔNG,"Cái giếng không nhốt nổi nó nữa. Nó trườn thẳng ra sông, tiện tay xin lại đôi mắt để còn nhìn đường."
-32,lat,124.7,4.4,"Tua nhanh: sao trời quay, núi mòn, sông đổi dòng",+ VÀI TRIỆU NĂM,"Sông rộng, cá nhiều, chẳng ai dám khều nó nữa. Cho nó thêm vài triệu năm, ăn no, ngủ kỹ."
-33,ket,129.1,5.2,Tờ hóa đơn dài chạy từng dòng,HÓA ĐƠN,Giờ tính tiền. Thân dài như rắn. Nhớt trơn tuồn tuột. Mào dọc sống lưng. Bốn cái chân. Và rất ghét bị khều.
-34,ket,134.3,1.9,"Sinh vật trồi lên giữa sông đêm trăng, tên hiện to",THUỒNG LUỒNG,Ông bà mình gọi nó là... thuồng luồng!
-35,ket,136.2,6.8,Tranh dân gian: người Việt cổ xăm mình bên sông,SỬ CŨ KỂ / Đại Việt sử ký toàn thư,"Sử cũ kể, thời vua Hùng, dân đi sông nước hay bị giao long làm hại, nên vua dạy dân vẽ mình cho giống thủy quái, để nó tưởng người nhà mà tha."
-36,ket,142.9,3.6,Dòng chữ nhỏ dưới màn hình,TIẾN HÓA GIẢ TƯỞNG / khả năng mượn là có thật,"Tất nhiên, đây là tiến hóa giả tưởng. Con lươn ngoài chợ thì vẫn là lươn thôi."
-37,ket,146.6,3.6,"Thuồng luồng nằm im, ôm cái gàu cũ",...,"Còn nó, thật ra đâu có dữ. Nó chỉ... nhớ cái gàu."
+14,mon2,45.1,2.9,"Người nằm ườn trên võng, dép bay tới",CHỦ NHẬT,"Bạn nằm ườn một ngày chủ nhật, đã bị mẹ gọi dậy ba lần."
+15,mon2,48.1,3.4,Lươn nằm thẳng đơ như khúc củi,CHẾ ĐỘ TIẾT KIỆM,"Lươn ta học theo, nằm im thin thít, nhịn ăn hết năm này qua năm khác."
+16,mon2,51.5,3.1,Cây sào thò xuống chọc chọc,TÁC DỤNG PHỤ,"Tác dụng phụ: im quá, dân làng tưởng khúc củi, thò sào xuống khều."
+17,mon3,54.6,3.6,Cá myxin cuộn mình trong nước sâu,MÓN 3: CÁ MYXIN,"Bị khều là phải có vũ khí. Món thứ ba, mượn của cá myxin: súng nhớt."
+18,mon3,58.3,5.4,"Cá mập đớp, nhớt nở phồng đầy miệng, nhả ra",NỞ 10.000 LẦN / chưa tới nửa giây,"Con này bị cá mập đớp là xả nhớt. Chưa tới nửa giây, nhớt nở gấp mười nghìn lần, cá mập nghẹn họng phải nhả ra."
+19,mon3,63.7,4.8,"Lươn xả nhớt, sào tuột, gàu tuột, bác trưởng thôn trượt dài",PHỤT!,"Lươn vốn đã trơn, giờ thêm món này thì thôi rồi. Phụt! Cây sào tuột. Cái gàu tuột. Bác trưởng thôn cũng tuột."
+20,mon3,68.5,3.6,Múc gàu nước đặc sệt kéo sợi,TÁC DỤNG PHỤ,Tác dụng phụ: nước giếng đặc như chè bột sắn. Cả làng chuyển sang dùng nước máy.
+21,doi,72.2,6.2,"Lươn lớn dần, nằm chật đáy giếng",CÁI → ĐỰC / chuyện có thật,"Yên thân rồi, nó tha hồ lớn. Và khúc này khỏi mượn của ai. Phần lớn lươn đồng lúc nhỏ là con cái, lớn lên lại hóa thành con đực."
+22,doi,78.4,3.7,"Lươn soi mình xuống mặt nước, ngạc nhiên",VÀI THÁNG LÀ XONG,"Thật trăm phần trăm, mất có vài tháng. Vừa quen làm mẹ, đùng một cái thành bố."
+23,mon4,82.1,6.9,Sa giông đực xòe mào răng cưa dọc lưng,MÓN 4: SA GIÔNG MÀO,"Mà đã là đực thì phải có cái để khoe. Món thứ tư, mượn của sa giông mào: cứ tới mùa cưới, con đực lại mọc một cái mào răng cưa chạy dọc lưng."
+24,mon4,89.0,1.7,"Lươn mọc mào, tạo dáng, đèn sân khấu bật",ĐẸP TRAI +100,"Mào lên một phát, bảnh hẳn ra."
+25,mon4,90.7,3.6,"Đèn tắt, giếng trống không, tiếng dế",TÁC DỤNG PHỤ,Tác dụng phụ: dưới giếng có mỗi mình nó. Khoe với ai? Khoe với cái gàu à?
+26,mon5,94.3,6.4,Lươn con mới nở có đôi vây ngực to,VÂY NGỰC / lươn con có thật,"Phải lên bờ thôi! Mà lên bằng gì? Bất ngờ chưa: lươn con mới nở vốn có một đôi vây, chừng hai tuần là rụng mất. Lần này nó giữ lại."
+27,mon5,100.7,6.8,Cá Polypterus chống vây đi trên cát,"MÓN 5: CÁ ĐI BỘ / Polypterus, châu Phi","Rồi mượn bài tập của một loài cá châu Phi. Người ta nuôi cá con trên cạn gần một năm, lớn lên nó chống vây đi khéo hơn hẳn anh em dưới nước."
+28,mon5,107.5,3.7,"Vây hóa mầm, mầm hóa chân, tua nhanh nhiều thế hệ",4 CÁI CHÂN / giả tưởng,"Đời này tập, đời sau tập tiếp. Hai cái vây, bốn cái mầm, rồi bốn cái chân."
+29,mon5,111.2,5.4,"Chân trước bám miệng giếng, chân sau còn dưới đáy",TÁC DỤNG PHỤ,"Tác dụng phụ: thân nó giờ dài sáu mét. Chân trước đã lên tới miệng giếng, chân sau còn đang hỏi: ủa, mình đi đâu thế?"
+30,lat,116.6,2.9,"Mưa trắng trời, nước tràn miệng giếng",MÙA LŨ,"Đúng lúc đó, lũ về. Nước ngập giếng, ngập luôn cả đường làng."
+31,lat,119.5,4.6,Bóng dài trườn qua cổng làng ra sông,RA SÔNG,"Cái giếng không nhốt nổi nó nữa. Nó trườn thẳng ra sông, tiện tay xin lại đôi mắt để còn nhìn đường."
+32,lat,124.1,4.4,"Tua nhanh: sao trời quay, núi mòn, sông đổi dòng",+ VÀI TRIỆU NĂM,"Sông rộng, cá nhiều, chẳng ai dám khều nó nữa. Cho nó thêm vài triệu năm, ăn no, ngủ kỹ."
+33,ket,128.5,5.0,Tờ hóa đơn dài chạy từng dòng,HÓA ĐƠN,Giờ tính tiền. Thân dài như rắn. Nhớt trơn tuồn tuột. Mào dọc sống lưng. Bốn cái chân. Và rất ghét bị khều.
+34,ket,133.5,1.9,"Sinh vật trồi lên giữa sông đêm trăng, tên hiện to",THUỒNG LUỒNG,Ông bà mình gọi nó là... thuồng luồng!
+35,ket,135.4,6.8,Tranh dân gian: người Việt cổ xăm mình bên sông,SỬ CŨ KỂ / Đại Việt sử ký toàn thư,"Sử cũ kể, thời vua Hùng, dân đi sông nước hay bị giao long làm hại, nên vua dạy dân vẽ mình cho giống thủy quái, để nó tưởng người nhà mà tha."
+36,ket,142.2,3.6,Dòng chữ nhỏ dưới màn hình,TIẾN HÓA GIẢ TƯỞNG / khả năng mượn là có thật,"Tất nhiên, đây là tiến hóa giả tưởng. Con lươn ngoài chợ thì vẫn là lươn thôi."
+37,ket,145.8,3.8,"Thuồng luồng nằm im, ôm cái gàu cũ",...,"Còn nó, thật ra đâu có dữ. Nó chỉ... nhớ cái gàu."

@@ -1,5 +1,5 @@
 """Tách kịch bản một tập.   python3 xuong/tach.py <thư mục tập> <thư mục tạm>
-Lần 1 (chưa có giọng): ra loi.txt để đọc, seo.json. Lần 2 (đã có giong.json): ra thêm canh.json, canh.csv, phu-de.srt khớp giọng thật.
+Lần 1 (chưa có giọng): ra loi.txt để đọc, seo.json. Lần 2 (đã có giong.json): ra thêm canh.json, phim.json (để quay), canh.csv, phu-de.srt khớp giọng thật.
 Kịch bản: đầu file là `khóa: giá trị`; sau đó `# đoạn`, mỗi cảnh một dòng `hình | nhãn trên màn hình | lời đọc`."""
 import sys, re, json, csv, pathlib
 tap, tam = map(pathlib.Path, sys.argv[1:3]); tam.mkdir(parents=True, exist_ok=True)
@@ -41,4 +41,6 @@ for i, (c, g) in enumerate(zip(C, G)):
 with open(tap / 'canh.csv', 'w', encoding='utf-8-sig', newline='') as f:
     w = csv.writer(f); w.writerow(['Cảnh', 'Đoạn', 'Bắt đầu (giây)', 'Dài (giây)', 'Hình', 'Nhãn trên màn hình', 'Lời đọc'])
     for i, c in enumerate(C, 1): w.writerow([i, c['doan'], round(c['bat_dau'], 1), round(c['ket_thuc'] - c['bat_dau'], 1), c['hinh'], ' / '.join(c['nhan']), c['loi']])
+K30 = lambda s: round(s * 30)
+(tam / 'phim.json').write_text(json.dumps(dict(fps=30, ten=K['ten'], canh=[dict(a=K30(c['bat_dau']) / 30, d=(K30(c['ket_thuc']) - K30(c['bat_dau'])) / 30, n=K30(c['ket_thuc']) - K30(c['bat_dau'])) for c in C], chu=[dict(a=round(a, 3), b=round(b, 3), chu=q) for a, b, q in S]), ensure_ascii=False), 'utf8')
 dai = C[-1]['ket_thuc']; print(f'dài {int(dai // 60)}:{dai % 60:04.1f}', '' if 120 <= dai <= 175 else '⚠ ngoài khoảng 2:00–2:55')

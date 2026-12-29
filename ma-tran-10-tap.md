@@ -2,7 +2,7 @@
 
 | Tập | Con vật → nơi rơi xuống | Thành | Món mượn dự kiến | Tình trạng |
 |---|---|---|---|---|
-| 1 | Lươn đồng → giếng làng | Thuồng luồng | cá mù Mexico, kỳ giông hang, cá myxin, sa giông mào, cá Polypterus | Có kịch bản, có giọng thử 2:30 |
+| 1 | Lươn đồng → giếng làng | Thuồng luồng | cá mù Mexico, kỳ giông hang, cá myxin, sa giông mào, cá Polypterus | Có kịch bản, giọng 2:30 đã chốt; hình thử 10 giây đầu (cảnh 1–4 trên 37) |
 | 2 | Cáo → hang tối | Hồ ly chín đuôi | chim dầu, mực nang, chuột chũi trụi lông, cáo đỏ vồ mồi | Đủ dữ kiện để viết |
 | 3 | Gà rừng → miệng núi lửa | Phượng hoàng | chim maleo, bọ xít pháo, thằn lằn bay, gấu nước | Thiếu số liệu núi lửa |
 | 4 | Rắn → bị bão cuốn lên mây | Rồng thời Lý | rắn bay, cá chình điện, cá mang rổ | Thiếu số liệu trên cao; rồng là linh vật |
