@@ -1,6 +1,6 @@
 // Tập 3 · Gà rừng thành phượng hoàng
 import {tap,cot} from '/xuong/may/dao-dien.js';import {gaLai,mon,beDa,trungChon,vali,dia,daNho} from '/tai-san/kho/lai.js';
-const N='BC17',ga=gaLai(),gb=gaLai({canh:1}),gc=gaLai({cut:1}),gl=gaLai({canh:1,luon:1}),lua=gaLai({canh:1,lua:1,duoiLua:1,luon:1,sai:1.0}),B=[beDa(1.25,3),0,.55,.9,1,0,''],MAI={mau:'#e6c39a'},Y=.55;
+const N='BC17',ga=gaLai(),gb=gaLai({canh:1}),gc=gaLai({cut:1}),gl=gaLai({canh:1,luon:1,cut:1}),lua=gaLai({canh:1,lua:1,duoiLua:1,luon:1,sai:1.0}),B=[beDa(1.25,3),0,.55,.9,1,0,''],MAI={mau:'#e6c39a'},Y=.55;
 const HD=mon('DC07',{dong:[['Lông rực như lửa',8],['Đuôi dài thướt tha',7],['Sống giữa lửa',9],['Bay lên từ đống tro',9]]});
 export const THE=null;
 export const CANH=tap([
@@ -25,7 +25,7 @@ export const CANH=tap([
 {b:['#8a3a1a','#e8a05a','#a85a2a'],v:[['SV23',0,.7,.4,1.3,.2,'phong:.72:2 nhun:.02',{mau:['#ffffff','#d99a5a']}]],c:'gan',h:'tan'},
 {b:['#1f6f8a','#8fd0e0','#4f8fa0'],v:[['SV23',0,.7,.4,1.3,.3,'boi:.5 nga@.42',{ic:[['giot',.2],['x',.6]]}]],c:'gan',h:'bot'},
 {b:N,v:[B,[gc,0,Y,.9,1.05,.3,'nhun:.02',{mau:['#d99a5a','#a8622a'],ic:[['...',.45]]}],['HU18',-.95,.45,1.0,.35,0,''],['HU18',.95,.45,1.0,.35,0,'']],c:'gan:1',h:'tan'},
-{b:N,v:[B,[ga,0,Y,.9,1.1,.2,'ngua:.45 nhay:.22:.55@.5',{ic:[['giot',.6]]}]],c:'thap:1',h:'tan'},
+{b:N,v:[B,[gc,0,Y,.9,1.1,.2,'ngua:.45 nhay:.22:.55@.5',{ic:[['giot',.6]]}]],c:'thap:1',h:'tan'},
 {b:'BC21',v:[['SV21',0,1.9,1.2,1.35,.3,'bay']],c:'gan',h:'la:#9fc85a'},
 {b:'BC18',v:[['SV21',0,1.5,.6,1.05,.9,'quaP:1.0 bay:.10']],c:'giua:0:1.0',h:'la:#9fc85a'},
 {b:N,v:[[gl,0,.8,.8,1.05,.1,'len:.7 bay:.10',{ic:[['!',.3]]}]],theo:1.2,c:'gan',h:'tan khoi:#ffb27a'},

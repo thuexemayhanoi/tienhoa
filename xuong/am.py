@@ -49,6 +49,6 @@ def main(d, ra, so=None):
         if ten[:2] == 'NN' or c > len(C): continue
         k = C[c - 1]; ham = ten.split(':'); so_ = [k['d'] if a == 'canh' else float(a) for a in ham[1:]]; q = kho(ham[0], *so_) if ham[0][:2] == 'AT' else globals()[ham[0]](*so_); i = int((k['a'] + t) * SR); m = min(len(q), n - i); s[i:i + m] += q[:m] * 10 ** (db / 20)
     e = np.sqrt(np.convolve(v[::48] ** 2, np.ones(200) / 200, 'same')); e = np.repeat(np.clip(e / .05, 0, 1), 48)[:n]; e = np.pad(e, (0, n - len(e)))
-    x = v + (s * 10 ** (-3.5 * e / 20) + (nhac(dai) * 10 ** (-17 / 20) if nen is None else nen) * 10 ** (-5 * e / 20)); x[-int(.25 * SR):] *= np.linspace(1, 0, int(.25 * SR)); sf.write(d / 'tron.wav', x / max(1, np.abs(x).max()) * .9, SR)
+    x = v + (s * 10 ** (-6 * e / 20) + (nhac(dai) * 10 ** (-17 / 20) if nen is None else nen) * 10 ** (-9 * e / 20)); x[-int(.25 * SR):] *= np.linspace(1, 0, int(.25 * SR)); sf.write(d / 'tron.wav', x / max(1, np.abs(x).max()) * .9, SR)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(d / 'tron.wav'), '-af', 'alimiter=limit=.89,loudnorm=I=-14:TP=-1.2:LRA=9', '-ar', '48000', '-ac', '2', ra], check=True); print(f'âm thanh {dai:.1f} giây')
 if __name__ == '__main__': main(sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else None)
