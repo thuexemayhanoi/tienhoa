@@ -102,12 +102,12 @@
   "ma": "AT10",
   "ten": "Chạy tán loạn",
   "nguon": "tự làm",
-  "dai": 1.39,
-  "lufs": -16.0,
-  "dinh": -2.0,
-  "phan_loa_dien_thoai": 0.99,
-  "trong_tam_hz": 1729,
-  "lang": 0.02
+  "dai": 2.3,
+  "lufs": -16.1,
+  "dinh": -1.9,
+  "phan_loa_dien_thoai": 0.28,
+  "trong_tam_hz": 205,
+  "lang": 0.0
  },
  {
   "ma": "AT11",
@@ -388,12 +388,12 @@
   "ma": "AT36",
   "ten": "Dơi bay",
   "nguon": "tự làm",
-  "dai": 1.94,
-  "lufs": -16.0,
-  "dinh": -2.5,
-  "phan_loa_dien_thoai": 0.95,
-  "trong_tam_hz": 1394,
-  "lang": 0.0
+  "dai": 1.86,
+  "lufs": -15.8,
+  "dinh": -2.2,
+  "phan_loa_dien_thoai": 0.73,
+  "trong_tam_hz": 570,
+  "lang": 0.02
  },
  {
   "ma": "AT37",
@@ -432,12 +432,12 @@
   "ma": "AT40",
   "ten": "Dung nham sôi",
   "nguon": "tự làm",
-  "dai": 3.2,
+  "dai": 2.6,
   "lufs": -15.9,
-  "dinh": -4.4,
-  "phan_loa_dien_thoai": 0.4,
-  "trong_tam_hz": 357,
-  "lang": 0.01
+  "dinh": -3.4,
+  "phan_loa_dien_thoai": 0.92,
+  "trong_tam_hz": 489,
+  "lang": 0.34
  },
  {
   "ma": "AT41",
@@ -531,23 +531,23 @@
   "ma": "AT49",
   "ten": "Thuyền gỗ kẽo kẹt",
   "nguon": "tự làm",
-  "dai": 1.9,
+  "dai": 3.2,
   "lufs": -16.0,
-  "dinh": -2.5,
-  "phan_loa_dien_thoai": 0.93,
-  "trong_tam_hz": 1547,
+  "dinh": -4.5,
+  "phan_loa_dien_thoai": 0.9,
+  "trong_tam_hz": 1967,
   "lang": 0.0
  },
  {
   "ma": "AT50",
   "ten": "Khỉ kêu",
   "nguon": "tự làm",
-  "dai": 1.14,
-  "lufs": -15.8,
-  "dinh": -7.2,
-  "phan_loa_dien_thoai": 0.96,
-  "trong_tam_hz": 1017,
-  "lang": 0.05
+  "dai": 1.0,
+  "lufs": -16.0,
+  "dinh": -8.8,
+  "phan_loa_dien_thoai": 0.98,
+  "trong_tam_hz": 1438,
+  "lang": 0.0
  },
  {
   "ma": "AT51",
@@ -630,12 +630,12 @@
   "ma": "AT58",
   "ten": "Ba tiếng sủa lệch nhau",
   "nguon": "tự làm",
-  "dai": 1.85,
+  "dai": 2.31,
   "lufs": -15.9,
-  "dinh": -4.1,
-  "phan_loa_dien_thoai": 1.0,
-  "trong_tam_hz": 770,
-  "lang": 0.23
+  "dinh": -5.8,
+  "phan_loa_dien_thoai": 0.94,
+  "trong_tam_hz": 751,
+  "lang": 0.35
  },
  {
   "ma": "AT59",

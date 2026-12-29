@@ -1,0 +1,233 @@
+﻿Mã,Tài sản,Điểm /10,Kết quả,Ghi chú
+SV01,Lươn đồng,7,Đạt,"thân ngắn hơn lươn thật, cảnh cận mặt đẹp hơn cảnh xa"
+SV02,Thuồng luồng,8,Đạt,
+SV03,Nhái,9,Đạt,
+SV04,Cá mù Mexico,7,Đạt,"thân trơn, thiếu vảy"
+SV05,Kỳ giông hang,7,Đạt,"chi nhỏ, xem xa khó thấy ngón"
+SV06,Cá myxin,8,Đạt,
+SV07,Cá mập,8,Đạt,
+SV08,Sa giông mào,8,Đạt,
+SV09,Cá Polypterus,7,Đạt,"nhỏ trong khung, nên quay cận"
+SV10,Lươn con có vây,7,Đạt,"giống lươn đồng, nhận ra nhờ vây"
+SV11,Cáo,9,Đạt,
+SV12,Hồ ly chín đuôi,9,Đạt,
+SV13,Chim dầu,7,Đạt,lông mặt ít chi tiết
+SV14,Chuột chũi trụi lông,8,Đạt,
+SV15,Đàn dơi,8,Đạt,
+SV16,Mực nang,8,Đạt,
+SV17,Gà rừng,9,Đạt,
+SV18,Phượng hoàng,8,Đạt,
+SV19,Gà con,9,Đạt,
+SV20,Chim maleo,8,Đạt,
+SV21,Thằn lằn bay,8,Đạt,
+SV22,Bọ xít pháo,8,Đạt,
+SV23,Gấu nước,8,Đạt,
+SV24,Rắn,8,Đạt,
+SV25,Rồng thời Lý,8,Đạt,
+SV26,Rắn bay,8,Đạt,
+SV27,Cá chình điện,7,Đạt,tia điện che bớt thân
+SV28,Cá mang rổ,8,Đạt,
+SV29,Rết,8,Đạt,
+SV30,Ngư Tinh,8,Đạt,
+SV31,Rết thác biết bơi,7,Đạt,"nhỏ trong khung, nên quay cận"
+SV32,Tôm tít,9,Đạt,
+SV33,Cá lớn săn mồi,8,Đạt,
+SV34,Khỉ,9,Đạt,
+SV35,Nhân ngư,8,Đạt,
+SV36,Rái cá biển,8,Đạt,
+SV37,Hải cẩu voi,8,Đạt,
+SV38,Cá heo,7,Đạt,"thân trơn, ít chi tiết"
+SV39,Dê núi,8,Đạt,
+SV40,Chimera,8,Đạt,
+SV41,Rồng Komodo,7,Đạt,màu đơn điệu
+SV42,Sư tử,9,Đạt,
+SV43,Rắn hổ mang phun nọc,8,Đạt,
+SV44,Bọ que,8,Đạt,
+SV45,Mộc Tinh,9,Đạt,
+SV46,Cây hồi sinh,7,Đạt,"cây nhỏ, nên quay cận lúc bung lá"
+SV47,Cây bắt ruồi,9,Đạt,
+SV48,Nấm mật,8,Đạt,
+SV49,Chó hoang,8,Đạt,
+SV50,Chó ba đầu Cerberus,9,Đạt,
+SV51,Vịt trời,8,Đạt,
+SV52,Cú mèo,9,Đạt,
+SV53,Voi châu Phi,9,Đạt,
+SV54,Rắn đuôi chuông,8,Đạt,
+SV55,Chó nhà,8,Đạt,
+SV56,Con Nghê,9,Đạt,
+SV57,Tê tê,9,Đạt,
+SV58,Cò mỏ giày,8,Đạt,
+SV59,Bào ngư,7,Đạt,"mắt là phần thêm cho vui, bào ngư thật không như vậy"
+SV60,Công,9,Đạt,
+NG01,Dân làng đội nón,7,Đạt,"dùng cho đám đông, mặt đơn giản"
+NG02,Bác trưởng thôn,8,Đạt,
+NG03,Người mẹ,8,Đạt,
+NG04,Người nằm võng,7,Đạt,"nhỏ trong khung, nên quay cận"
+NG05,Nhà khoa học,9,Đạt,
+NG06,Vua Hùng,9,Đạt,
+NG07,Người Việt cổ xăm mình,8,Đạt,
+NG08,Lạc Long Quân,8,Đạt,
+NG09,Ngư dân,8,Đạt,
+BC01,Giếng nhìn từ đáy lên,7,Đạt,vân gạch dày dễ rung hình khi máy quay lùi
+BC02,Giếng cắt dọc,7,Đạt,nền hơi tối
+BC03,Cận cảnh dưới nước giếng,8,Đạt,
+BC04,Làng đêm,8,Đạt,
+BC05,Quầy mượn đồ của tự nhiên,9,Đạt,
+BC06,Hang ngầm ngập nước,8,Đạt,
+BC07,Biển sâu,9,Đạt,
+BC08,Nhà có võng,8,Đạt,
+BC09,Ao mùa xuân,8,Đạt,
+BC10,Bãi thử đi bộ trên cạn,8,Đạt,
+BC11,Làng ngập lũ,9,Đạt,
+BC12,Sông đêm trăng,9,Đạt,
+BC13,Bờ sông thời vua Hùng,8,Đạt,
+BC14,Hang đá khô,8,Đạt,
+BC15,Cửa hang trong rừng,7,Đạt,dây leo đều quá
+BC16,Hồ Tây xưa,7,Đạt,"mặt hồ trống, cần có nhân vật"
+BC17,Miệng núi lửa,8,Đạt,
+BC18,Rừng tre,8,Đạt,
+BC19,Bãi đất nóng,8,Đạt,
+BC20,Trong mây bão,9,Đạt,
+BC21,Tán rừng nhìn từ cao,7,Đạt,tán cây tròn đơn giản
+BC22,Trên biển mây,7,Đạt,"nền trống, để dành chỗ cho rồng"
+BC23,Kinh thành thời Lý,8,Đạt,
+BC24,Mặt biển có thuyền,9,Đạt,
+BC25,Thác nước,9,Đạt,
+BC26,Rạn san hô,9,Đạt,
+BC27,Bờ biển đá,8,Đạt,
+BC28,Vách núi đá,7,Đạt,vách đá ít chi tiết
+BC29,Đồng cỏ thú dữ,8,Đạt,
+BC30,Rừng già khô hạn,8,Đạt,
+BC31,Gốc cổ thụ nghìn năm,8,Đạt,
+BC32,Cổng âm phủ,9,Đạt,
+BC33,Sân nhà quê,8,Đạt,
+BC34,Cổng đình,9,Đạt,
+DC01,Cái gàu,8,Đạt,
+DC02,Nhà tranh,7,Đạt,mặt tường phẳng
+DC03,Cây cau,7,Đạt,"đơn giản, dùng làm nền"
+DC04,Miệng giếng gạch,8,Đạt,
+DC05,Biển hiệu và kệ quầy,9,Đạt,
+DC06,Thẻ mượn đồ,8,Đạt,
+DC07,Tờ hóa đơn,9,Đạt,
+DC08,Đồng hồ năng lượng,9,Đạt,
+DC09,Cuốn lịch lật,8,Đạt,
+DC10,Cây sào,7,Đạt,đơn giản
+DC11,Võng và dép,8,Đạt,
+DC12,Cổng làng,9,Đạt,
+DC13,Đèn sân khấu,9,Đạt,
+DC14,Đôi mắt tháo rời,8,Đạt,
+DC15,Tranh dân gian,9,Đạt,
+DC16,Chín cái đuôi rời,8,Đạt,
+DC17,Bộ lông đổi màu,8,Đạt,
+DC18,Ổ trứng,8,Đạt,
+DC19,Bình phun lửa,8,Đạt,
+DC20,Bộ lông vũ rực rỡ,8,Đạt,
+DC21,Cột thu lôi,8,Đạt,
+DC22,Vòi tưới mưa,8,Đạt,
+DC23,Mây ngồi,8,Đạt,
+DC24,Thuyền gỗ,8,Đạt,
+DC25,Găng đấm bốc,8,Đạt,
+DC26,Đuôi cá,8,Đạt,
+DC27,Kính bơi,8,Đạt,
+DC28,Sừng và bờm,8,Đạt,
+DC29,Bụi gai và đá,7,Đạt,"gai mảnh, xem nhỏ khó thấy"
+DC30,Rìu tiều phu,8,Đạt,
+DC31,Rễ và tán lá,8,Đạt,
+DC32,Bát ăn ba ngăn,8,Đạt,
+DC33,Dây xích,8,Đạt,
+DC34,Trống đình,9,Đạt,
+DC35,Bậc đá và lư hương,7,Đạt,bậc đá trơn
+HU01,Nước bắn,7,Đạt,giọt nước to so với thật
+HU02,Bong bóng,7,Đạt,đơn giản
+HU03,Luồng sáng,8,Đạt,
+HU04,Nhớt nở phồng,8,Đạt,
+HU05,Mưa và nước dâng,8,Đạt,
+HU06,Tua nhanh triệu năm,9,Đạt,
+HU07,Mọc thêm bộ phận,8,Đạt,
+HU08,"Trái tim, chấm hỏi, sao choáng",9,Đạt,
+HU09,Lộ tên quái vật,9,Đạt,
+HU10,Cắt lớp nhìn vào trong thân,9,Đạt,
+HU11,Đổi màu lan dần,8,Đạt,
+HU12,Sóng âm,8,Đạt,
+HU13,Dung nham và tàn lửa,8,Đạt,
+HU14,Tia nóng phụt ra,7,Đạt,tia hơi cứng
+HU15,Sấm sét,9,Đạt,
+HU16,Mây cuộn,7,Đạt,mây khối tròn
+HU17,Cú đấm vỡ nước,8,Đạt,
+HU18,Lửa,8,Đạt,
+HU19,"Lá rụng, rễ bò",8,Đạt,
+HU20,Khói hương,8,Đạt,
+AT01,Còi trượt rơi tự do,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 2.3 giây, -16.0 LUFS, đỉnh -15.3 dB"
+AT02,Gió rít,7,Đạt,"Máy nghe ra: gió. 2.4 giây, -16.0 LUFS, đỉnh -5.4 dB"
+AT03,Rơi tõm,8,Đạt,"Máy nghe ra: rơi tõm. 1.27 giây, -16.0 LUFS, đỉnh -2.8 dB"
+AT04,Bong bóng ục ục,8,Đạt,"Máy nghe ra: rơi tõm, bong bóng. 1.6 giây, -16.0 LUFS, đỉnh -3.2 dB"
+AT05,Thẻ giấy rơi,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 0.16 giây, đỉnh -2.0 dB"
+AT06,Nền dưới nước,7,Đạt,"Máy nghe ra: sóng, biển. 6.0 giây, -15.9 LUFS, đỉnh -3.5 dB"
+AT07,Cú đùng,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 2.2 giây, -16.1 LUFS, đỉnh -2.0 dB"
+AT08,Tiếng gầm,7,Đạt,"Máy nghe ra: tiếng gầm. 3.6 giây, -15.9 LUFS, đỉnh -5.1 dB"
+AT09,Dế đêm,8,Đạt,"Máy nghe ra: dế, côn trùng. 6.0 giây, -16.1 LUFS, đỉnh -12.3 dB"
+AT10,Chạy tán loạn,,Cần nghe,"Máy chưa nghe ra tiếng chạy; cần tai người. 2.3 giây, -16.1 LUFS, đỉnh -1.9 dB"
+AT11,Chuông quầy mượn đồ,8,Đạt,"Máy nghe ra: chuông. 1.5 giây, -16.0 LUFS, đỉnh -6.7 dB"
+AT12,"Nhấn ""tác dụng phụ""",7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 1.42 giây, -15.9 LUFS, đỉnh -7.2 dB"
+AT13,In hóa đơn,8,Đạt,"Tiếng đang dùng ở kênh Bi. 2.06 giây, -19.5 LUFS, đỉnh -2.5 dB"
+AT14,Tính tiền,8,Đạt,"Tiếng đang dùng ở kênh Bi. 1.23 giây, -18.4 LUFS, đỉnh -1.8 dB"
+AT15,Lộ tên quái vật,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 2.41 giây, -16.0 LUFS, đỉnh -3.7 dB"
+AT16,Tua thời gian,8,Đạt,"Tiếng đang dùng ở kênh Bi. 2.06 giây, -16.6 LUFS, đỉnh -6.5 dB"
+AT17,Mọc bộ phận,8,Đạt,"Tiếng đang dùng ở kênh Bi. 1.63 giây, -16.1 LUFS, đỉnh -5.0 dB"
+AT18,Biến hình,8,Đạt,"Tiếng đang dùng ở kênh Bi. 2.14 giây, -16.2 LUFS, đỉnh -6.3 dB"
+AT19,Vù chuyển cảnh,8,Đạt,"Tiếng đang dùng ở kênh Bi. 0.76 giây, -15.5 LUFS, đỉnh -6.3 dB"
+AT20,Sai rồi,8,Đạt,"Tiếng đang dùng ở kênh Bi. 0.92 giây, -15.2 LUFS, đỉnh -4.4 dB"
+AT21,Nảy ra ý,8,Đạt,"Tiếng đang dùng ở kênh Bi. 1.05 giây, -15.0 LUFS, đỉnh -3.2 dB"
+AT22,Nhấn hài,8,Đạt,"Tiếng đang dùng ở kênh Bi. 1.21 giây, -15.2 LUFS, đỉnh -2.0 dB"
+AT23,Ồ ngạc nhiên,8,Đạt,"Tiếng đang dùng ở kênh Bi. 1.24 giây, -15.2 LUFS, đỉnh -1.6 dB"
+AT24,Tim đập,8,Đạt,"Tiếng đang dùng ở kênh Bi. 3.4 giây, -15.3 LUFS, đỉnh -2.2 dB"
+AT25,Rơi bịch,8,Đạt,"Tiếng đang dùng ở kênh Bi. 0.89 giây, -15.0 LUFS, đỉnh -2.5 dB"
+AT26,Ngã lộn nhào,8,Đạt,"Tiếng đang dùng ở kênh Bi. 1.77 giây, -15.9 LUFS, đỉnh -1.8 dB"
+AT27,Ngáy,8,Đạt,"Tiếng đang dùng ở kênh Bi. 5.01 giây, -15.3 LUFS, đỉnh -3.0 dB"
+AT28,Xoẹt cắt,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 0.3 giây, đỉnh -1.6 dB"
+AT29,Phụt nhớt,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 0.9 giây, -16.1 LUFS, đỉnh -1.8 dB"
+AT30,Trượt dài tuột tay,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 1.1 giây, -16.0 LUFS, đỉnh -8.6 dB"
+AT31,Vỗ tay,8,Đạt,"Tiếng đang dùng ở kênh Bi. 3.49 giây, -15.4 LUFS, đỉnh -3.0 dB"
+AT32,Mưa lớn,8,Đạt,"Tiếng đang dùng ở kênh Bi. 6.0 giây, -16.3 LUFS, đỉnh -6.4 dB"
+AT33,Nước lũ chảy,8,Đạt,"Tiếng đang dùng ở kênh Bi. 3.0 giây, -16.4 LUFS, đỉnh -4.6 dB"
+AT34,Sấm sét,8,Đạt,"Tiếng đang dùng ở kênh Bi. 4.34 giây, -16.3 LUFS, đỉnh -1.3 dB"
+AT35,Tiếng click dội hang,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 1.93 giây, -16.3 LUFS, đỉnh -1.7 dB"
+AT36,Dơi bay,,Cần nghe,"Máy chưa nghe ra tiếng cánh dơi; cần tai người. 1.86 giây, -15.8 LUFS, đỉnh -2.2 dB"
+AT37,Cáo kêu,8,Đạt,"Tiếng đang dùng ở kênh Bi. 1.04 giây, -16.1 LUFS, đỉnh -2.3 dB"
+AT38,Lấp lánh,8,Đạt,"Tiếng đang dùng ở kênh Bi. 2.02 giây, -15.0 LUFS, đỉnh -7.5 dB"
+AT39,Gà gáy,8,Đạt,"Tiếng đang dùng ở kênh Bi. 5.35 giây, -16.1 LUFS, đỉnh -8.3 dB"
+AT40,Dung nham sôi,8,Đạt,"Máy nghe ra: bọt sôi (rơi tõm). 2.6 giây, -15.9 LUFS, đỉnh -3.4 dB"
+AT41,Lửa cháy,8,Đạt,"Tiếng đang dùng ở kênh Bi. 4.99 giây, -18.5 LUFS, đỉnh -1.9 dB"
+AT42,Tia nóng tạch tạch,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 1.4 giây, -16.0 LUFS, đỉnh -3.1 dB"
+AT43,Rắn xì,8,Đạt,"Máy nghe ra: tiếng xì. 1.7 giây, -15.9 LUFS, đỉnh -8.1 dB"
+AT44,Điện giật,7,Đạt,"Máy nghe ra: nhiễu điện. 1.4 giây, -15.8 LUFS, đỉnh -3.7 dB"
+AT45,Bão cuốn,8,Đạt,"Tiếng đang dùng ở kênh Bi. 4.5 giây, -16.2 LUFS, đỉnh -3.4 dB"
+AT46,Phun nước,7,Đạt,"Máy nghe ra: phun. 1.6 giây, -16.0 LUFS, đỉnh -8.7 dB"
+AT47,Chân rết lách cách,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 1.8 giây, -16.1 LUFS, đỉnh -7.1 dB"
+AT48,Cú đấm tôm tít,7,Đạt,"Tiếng nhấn hoạt hình, máy không có nhãn tương ứng; chấm theo độ to và độ sạch. 0.63 giây, -17.0 LUFS, đỉnh -1.9 dB"
+AT49,Thuyền gỗ kẽo kẹt,,Cần nghe,"Máy nghe ra tiếng sóng, chưa nghe ra tiếng gỗ kẽo kẹt; cần tai người. 3.2 giây, -16.0 LUFS, đỉnh -4.5 dB"
+AT50,Khỉ kêu,,Cần nghe,"Máy nghe thành tiếng cười khúc khích; cần tai người. 1.0 giây, -16.0 LUFS, đỉnh -8.8 dB"
+AT51,Sóng biển,8,Đạt,"Tiếng đang dùng ở kênh Bi. 16.0 giây, -27.3 LUFS, đỉnh -13.0 dB"
+AT52,Dê kêu,8,Đạt,"Máy nghe ra: cừu, dê kêu. 0.7 giây, -15.9 LUFS, đỉnh -4.1 dB"
+AT53,Sư tử gầm,8,Đạt,"Máy nghe ra: tiếng gầm. 3.6 giây, -16.0 LUFS, đỉnh -9.8 dB"
+AT54,Gỗ nứt,8,Đạt,"Tiếng đang dùng ở kênh Bi. 1.84 giây, -17.7 LUFS, đỉnh -1.4 dB"
+AT55,Lá xào xạc,8,Đạt,"Tiếng đang dùng ở kênh Bi. 1.91 giây, -16.7 LUFS, đỉnh -1.4 dB"
+AT56,Rừng đêm,8,Đạt,"Tiếng đang dùng ở kênh Bi. 16.0 giây, -27.3 LUFS, đỉnh -14.8 dB"
+AT57,Chó sủa,8,Đạt,"Tiếng đang dùng ở kênh Bi. 1.54 giây, -16.1 LUFS, đỉnh -8.3 dB"
+AT58,Ba tiếng sủa lệch nhau,7,Đạt,"Máy nghe ra: chó sủa. 2.31 giây, -15.9 LUFS, đỉnh -5.8 dB"
+AT59,Xích kéo,8,Đạt,"Máy nghe ra: xích va nhau. 1.65 giây, -16.4 LUFS, đỉnh -1.6 dB"
+AT60,Trống đình,7,Đạt,"Máy nghe ra: trống. 3.06 giây, -15.9 LUFS, đỉnh -2.4 dB"
+AT61,Đường làng,8,Đạt,"Tiếng đang dùng ở kênh Bi. 16.0 giây, -27.2 LUFS, đỉnh -14.2 dB"
+NN01,Rón rén (bản chủ đạo),8,Đạt,"Máy nghe ra là nhạc. 32.54 giây, -18.0 LUFS, đỉnh -5.2 dB"
+NN02,Nhạc hiệu kênh 3 giây,8,Đạt,"Máy nghe ra là nhạc. 3.9 giây, -17.9 LUFS, đỉnh -5.6 dB"
+NN03,Quầy mượn đồ,8,Đạt,"Máy nghe ra là nhạc. 18.46 giây, -18.0 LUFS, đỉnh -4.8 dB"
+NN04,"Tác dụng phụ, lật hài",8,Đạt,"Máy nghe ra là nhạc. 17.78 giây, -17.9 LUFS, đỉnh -5.0 dB"
+NN05,"Lẻ loi, buồn cười",8,Đạt,"Máy nghe ra là nhạc. 36.92 giây, -18.0 LUFS, đỉnh -5.6 dB"
+NN06,Khoe mẽ,8,Đạt,"Máy nghe ra là nhạc. 16.27 giây, -17.9 LUFS, đỉnh -5.3 dB"
+NN07,Gay cấn,8,Đạt,"Máy nghe ra là nhạc. 27.04 giây, -18.0 LUFS, đỉnh -4.0 dB"
+NN08,"Biển sâu, bí ẩn",8,Đạt,"Máy nghe ra là nhạc. 32.0 giây, -18.0 LUFS, đỉnh -4.0 dB"
+NN09,Lửa và bão,8,Đạt,"Máy nghe ra là nhạc. 25.26 giây, -18.0 LUFS, đỉnh -4.6 dB"
+NN10,Tua triệu năm,8,Đạt,"Máy nghe ra là nhạc. 15.6 giây, -18.4 LUFS, đỉnh -2.3 dB"
+NN11,Quái vật lộ diện,8,Đạt,"Máy nghe ra là nhạc. 20.35 giây, -17.7 LUFS, đỉnh -5.8 dB"
+NN12,Dân gian Việt,8,Đạt,"Máy nghe ra là nhạc. 40.0 giây, -18.0 LUFS, đỉnh -4.1 dB"
+NN13,Kết dí dỏm,8,Đạt,"Máy nghe ra là nhạc. 10.32 giây, -18.0 LUFS, đỉnh -3.2 dB"

@@ -1,7 +1,7 @@
 // 35 đạo cụ. Đặt trên y=0, mặt chính nhìn +z.
 import {THREE,V,kep,muot,tron,rng,M,qua,ong,chuoi,hop,vong,doi,dich,bungLung,van,dom,nan,da,luoi,nhom,dat,khop,mat,haiMat,soi,cuoi,tam,nhieu,than,noi,tronMau,gan,bam,mieng,vet,lan} from './nan.js';
 import {quat,vayDung} from './sinh-vat-nuoc.js';import {longVu,canhXoe} from './chim.js';import {vongMang,dep} from './nguoi.js';
-import {tranh,VACH,GACH,DAT,quang,gau,nhaTranh,cayCau,giengNgoai} from '/xuong/may/the-gioi.js';
+import {tranh,VACH,GACH,DAT,quang,gau,nhaTranh,cayCau,giengNgoai} from '/xuong/may/the-gioi.js';import {phong} from '/xuong/may/chu.js';
 const S=Math.sin,Co=Math.cos,PI=Math.PI;const C=m=>new THREE.Color(m);
 export const H=(w,h,d,m,o={})=>{const b=Math.min(w,h,d)*(o.bo??.22);return luoi(new THREE.ExtrudeGeometry((()=>{const s=new THREE.Shape(),x=w/2-b,y=h/2-b,r=b;s.moveTo(-x-r,-y);s.lineTo(-x-r,y);s.absarc(-x,y,r,PI,PI/2,true);s.lineTo(x,y+r);s.absarc(x,y,r,PI/2,0,true);s.lineTo(x+r,-y);s.absarc(x,-y,r,0,-PI/2,true);s.lineTo(-x,-y-r);s.absarc(-x,-y,r,-PI/2,-PI,true);return s;})(),{depth:Math.max(.001,d-b*1.2),bevelEnabled:true,bevelThickness:b*.6,bevelSize:b*.0+.0005,bevelSegments:2,curveSegments:5}).translate(0,0,-Math.max(.001,d-b*1.2)/2),{mau:m,nham:.65,bong:.25,...o});};
 export const T=(r1,r2,h,m,o={})=>luoi(new THREE.CylinderGeometry(r1,r2,h,o.canh||36,1,!!o.ho),{mau:m,nham:.6,bong:.3,...o});
@@ -9,8 +9,8 @@ export const Q=(r,m,o={})=>{const g=new THREE.SphereGeometry(1,28,20);typeof r==
 const go=(u=1,v=1,m='#a9713c')=>VACH(m,u,v,700);
 // bảng chữ vẽ bằng canvas
 export const chuBang=(w,h,px,ve,o={})=>{const t=tranh(px,Math.round(px*h/w),ve);t.anisotropy=8;const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h,o.nx||1,o.ny||1),new THREE.MeshStandardMaterial({map:t,roughness:.85,side:o.hai?THREE.DoubleSide:THREE.FrontSide,transparent:!!o.trong}));m.castShadow=!!o.bong;m.receiveShadow=true;return m;};
-const viet=(x,s,X,Y,co,m,f='Bungee',o={})=>{x.font=`${f==='Bungee'?400:900} ${co}px ${f}`;x.textAlign=o.canh||'center';x.textBaseline='middle';if(o.vien){x.lineWidth=o.vien;x.strokeStyle=o.mv||'#3a1c0c';x.lineJoin='round';x.strokeText(s,X,Y);}x.fillStyle=m;x.fillText(s,X,Y);};
-export const vua=(x,s,X,Y,co,W,m,f,o)=>{x.font=`${f==='Bungee'?400:900} ${co}px ${f}`;const w=x.measureText(s).width;viet(x,s,X,Y,w>W?co*W/w:co,m,f,o);};
+const viet=(x,s,X,Y,co,m,f='Bungee',o={})=>{x.font=f==='Bungee'?phong(s,co):`900 ${co}px ${f}`;x.textAlign=o.canh||'center';x.textBaseline='middle';if(o.vien){x.lineWidth=o.vien;x.strokeStyle=o.mv||'#3a1c0c';x.lineJoin='round';x.strokeText(s,X,Y);}x.fillStyle=m;x.fillText(s,X,Y);};
+export const vua=(x,s,X,Y,co,W,m,f,o)=>{x.font=f==='Bungee'?phong(s,co):`900 ${co}px ${f}`;const w=x.measureText(s).width;viet(x,s,X,Y,w>W?co*W/w:co,m,f,o);};
 
 const lo=(m)=>nhom(dat(T(.085,.085,.17,'#dff4f8',{mo:.34,nham:.05,bong:1,anh:1.2}),[0,.085,0]),dat(T(.090,.090,.028,'#b5793f',{nham:.8}),[0,.185,0]),dat(T(.078,.078,.10,m,{mo:.55,nham:.1,bong:1}),[0,.055,0]));
 const cau=(m,x=0,y=0,z=0,r=.03)=>nhom(dat(luoi(new THREE.SphereGeometry(r,20,16),{mau:'#fffdf4',bong:1,nham:.1}),[x,y,z]),dat(luoi(new THREE.SphereGeometry(r*.58,16,12),{mau:m,bong:1}),[x,y,z+r*.55]),dat(luoi(new THREE.SphereGeometry(r*.30,12,10),{mau:'#0a0806'}),[x,y,z+r*.90]));

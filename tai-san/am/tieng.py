@@ -35,5 +35,33 @@ def giong(ten, ha, ham, meo):                                     # giọng ngư
     x, r = sf.read(pathlib.Path(__file__).parent / 'giong' / f'{ten}.ogg'); y = np.interp(np.arange(0, len(x), ha * r / SR), np.arange(len(x)), x); y = y[-int(3.6 * SR):] if len(y) > 3.6 * SR else y; t = np.arange(len(y)) / SR; y = y * np.minimum(1, t / .12) * (1 + ham * np.sign(np.sin(2 * np.pi * 37 * t))); return np.tanh(y / np.abs(y).max() * meo)
 def do_san(ten):                                                  # tiếng đã dò thông số bằng do-tieng.py
     import json; s = importlib.util.spec_from_file_location('dt', pathlib.Path(__file__).with_name('do-tieng.py')); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m.M[ten][0](json.loads(pathlib.Path(__file__).with_name('thong-so.json').read_text('utf8'))[ten]['p'])
-DO = {t: (lambda t=t: do_san(t)) for t in ('Dê kêu', 'Rắn xì', 'Phun nước', 'Rơi tõm', 'Gió rít', 'Xích kéo', 'Điện giật')} | {'Sư tử gầm': lambda: giong('gao', .38, .6, 4), 'Tiếng gầm': lambda: giong('gam', .38, .6, 4), 'Khỉ kêu': lambda: giong('khi', 1.7, 0, 1)}
+def mau(ten):                                                     # mẫu thu sẵn trong giong/, về 48 kHz một kênh
+    import soundfile as sf
+    x, r = sf.read(pathlib.Path(__file__).parent / 'giong' / f'{ten}.ogg'); x = x.mean(1) if x.ndim > 1 else x; return np.interp(np.arange(0, len(x), r / SR), np.arange(len(x)), x)
+def cao(x, k): return np.interp(np.arange(0, len(x), k), np.arange(len(x)), x)
+def gon(x): e = np.convolve(np.abs(x), np.ones(960) / 960, 'same'); k = np.nonzero(e > e.max() * .06)[0]; return x[k[0]:k[-1]]
+def chuan(*L): return [(t, y / (np.abs(y).max() + 1e-9), k) for t, y, k in L]
+def ba_cho(): d = gon(mau('cho')); return ghep(3.4, *chuan((0, d, 1), (.28, cao(d, 1.3), .75), (.6, cao(d, .8), 1)))                       # chó của kênh Bi sủa ba giọng
+def thuyen(): y = gon(mau('cua')); return ghep(3.2, *chuan((.1, cao(y, .9), .6), (1.5, cao(y[::-1].copy(), .99), .48), (0, mau('song'), .45)))    # tiếng gỗ rít trên nền sóng
+def soi_dac():                                                    # dung nham: ít bọt, to, trầm, kêu "ục" chậm
+    q = np.random.default_rng(3); x = np.zeros(3 * SR)
+    for t in np.sort(q.uniform(0, 2.75, 16)): w = q.uniform(.05, .17); m = int(w * SR); u = np.arange(m) / SR; f = q.uniform(150, 500); y = np.sin(2 * np.pi * np.cumsum(f * (1 + 2.4 * (u / w) ** 2)) / SR) * np.sin(np.pi * u / w) ** 1.5 * q.uniform(.3, 1); i = int(t * SR); x[i:i + m] += y[:len(x) - i]
+    return x
+def dap_canh():
+    q = np.random.default_rng(4); x = np.zeros(int(2.2 * SR)); m = int(.1 * SR)
+    for _ in range(2):
+        t = q.uniform(0, .3)
+        while t < 1.95: y = loc(q.standard_normal(m + 400), 'band', [90, 700])[400:] * np.exp(-np.linspace(0, 5, m)) * np.minimum(1, np.arange(m) / 60); i = int(t * SR); x[i:i + m] += y[:len(x) - i] * q.uniform(.5, 1); t += 1 / 8 * q.uniform(.9, 1.1)
+    for a in (.3, .42, .95, 1.3, 1.36): y = quet(np.linspace(7600, 5000, m // 2)) * np.hanning(m // 2); i = int(a * SR); x[i:i + len(y)] += y * np.abs(x).max() * .10    # vài tiếng chíp
+    return x
+def chay_loan():                                                  # nhiều người chạy trên đất: cắt từng bước chân trong mẫu rồi rải lại
+    b = mau('buoc'); e = np.convolve(np.abs(b), np.ones(960) / 960, 'same'); K = np.nonzero(np.diff((e > e.max() * .25).astype(int)) == 1)[0]; S = []; l = -9999; q = np.random.default_rng(2)
+    for i in K:
+        if i - l > .12 * SR: y = b[max(0, i - 240):i + int(.16 * SR)]; S.append(y * np.linspace(1, 0, len(y))); l = i
+    L = []
+    for _ in range(2):
+        t = q.uniform(0, .2); v = 3.4 * q.uniform(.92, 1.08); p = .9 * q.uniform(.9, 1.12); k = q.uniform(.5, 1)
+        while t < 2.1: L.append((t, cao(S[q.integers(len(S))], p), k * q.uniform(.7, 1))); t += 1 / v * q.uniform(.94, 1.06)
+    return ghep(2.3, *chuan(*L))
+DO = {t: (lambda t=t: do_san(t)) for t in ('Dê kêu', 'Rắn xì', 'Phun nước', 'Rơi tõm', 'Gió rít', 'Xích kéo', 'Điện giật')} | {'Sư tử gầm': lambda: giong('gao', .38, .6, 4), 'Tiếng gầm': lambda: giong('gam', .38, .6, 4), 'Khỉ kêu': lambda: giong('khi', 1.8, 0, 4), 'Ba tiếng sủa lệch nhau': ba_cho, 'Thuyền gỗ kẽo kẹt': thuyen, 'Dung nham sôi': soi_dac, 'Dơi bay': dap_canh, 'Chạy tán loạn': chay_loan}
 MOI = [('Chuông quầy mượn đồ', chuong_quay), ('Nhấn "tác dụng phụ"', tac_dung_phu), ('Lộ tên quái vật', lo_ten), ('Xoẹt cắt', xoet), ('Phụt nhớt', phut), ('Trượt dài tuột tay', tuot), ('Tiếng click dội hang', click_hang), ('Dơi bay', doi_bay), ('Dung nham sôi', dung_nham), ('Tia nóng tạch tạch', tia_nong), ('Rắn xì', ran_xi), ('Điện giật', dien), ('Phun nước', phun), ('Chân rết lách cách', chan_ret), ('Cú đấm tôm tít', dam), ('Thuyền gỗ kẽo kẹt', ken_ket), ('Khỉ kêu', khi), ('Dê kêu', de_keu), ('Sư tử gầm', su_tu), ('Ba tiếng sủa lệch nhau', ba_dau), ('Xích kéo', xich), ('Trống đình', trong_dinh)]

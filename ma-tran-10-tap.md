@@ -7,11 +7,13 @@
 | 3 | Gà rừng → miệng núi lửa | Phượng hoàng | chim maleo, bọ xít pháo, thằn lằn bay, gấu nước | Thiếu số liệu núi lửa |
 | 4 | Rắn → bị bão cuốn lên mây | Rồng thời Lý | rắn bay, cá chình điện, cá mang rổ | Thiếu số liệu trên cao; rồng là linh vật |
 | 5 | Rết → Biển Đông | Ngư Tinh | rết thác biết bơi, tôm tít, mực | Đủ dữ kiện để viết |
-| 6 | Khỉ → biển | Nhân ngư | chưa nghiên cứu | Khán giả xin; cần nghiên cứu |
-| 7 | Dê núi → đất thú dữ | Chimera | rồng Komodo, bọ xít pháo | Khán giả xin; dữ kiện còn mỏng |
-| 8 | Bọ que → rừng già khô hạn | Mộc Tinh | gấu nước | Dữ kiện còn mỏng |
-| 9 | Chó hoang → cửa hang núi lửa | Chó ba đầu Cerberus | chưa nghiên cứu | Khán giả xin; cần nghiên cứu |
-| 10 | Chó nhà → cổng đình | Con Nghê | chưa nghiên cứu | Linh vật thờ, đùa nhẹ; cần nghiên cứu |
+| 6 | Khỉ → biển | Nhân ngư | rái cá biển, hải cẩu voi, cá heo | Khán giả xin; cá heo cần nguồn |
+| 7 | Dê núi → đất thú dữ | Chimera | rồng Komodo, bọ xít pháo, rắn hổ mang phun nọc | Khán giả xin; dữ kiện còn mỏng |
+| 8 | Bọ que → rừng già khô hạn | Mộc Tinh | gấu nước, cây hồi sinh, cây bắt ruồi, nấm mật | Cây bắt ruồi cần nguồn |
+| 9 | Chó hoang → cửa hang núi lửa | Chó ba đầu Cerberus | vịt trời, cú mèo, voi châu Phi, rắn đuôi chuông | Khán giả xin; cú mèo và rắn đuôi chuông cần nguồn |
+| 10 | Chó nhà → cổng đình | Con Nghê | tê tê, cò mỏ giày, bào ngư, công | Linh vật thờ, đùa nhẹ; cò mỏ giày và công cần nguồn |
+
+Hình, tiếng và nhạc cho cả 10 tập đã có đủ trong `tai-san/`. Dữ kiện của loài cho mượn tập 6–10: `ghi-chu/loai-cho-muon.md`.
 
 ## Ghi chú truyền thuyết
 
